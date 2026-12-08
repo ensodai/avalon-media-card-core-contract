@@ -1,6 +1,7 @@
 package org.ensodai.avalonmediacard.contract.model
 
 import kotlinx.serialization.Serializable
+import kotlin.jvm.JvmInline
 
 /**
  * Главный агрегат экрана статистики.
@@ -15,7 +16,8 @@ data class UserStatsDto(
     val topPeople: TopPeopleStatsDto,
     val archetype: ArchetypeDto?,
     val decadesBreakdown: List<DecadeStatDto>,
-    val activityHeatmap: ActivityHeatmapDto
+    val activityHeatmap: ActivityHeatmapDto,
+    val countryBreakdown: List<CountryStatDto> = emptyList()
 )
 
 /**
@@ -75,6 +77,23 @@ data class LibraryStatsDto(
 data class GenreStatDto(
     val genreId: Int,
     val genreName: String,
+    val watchedCount: Int,
+    val percentage: Float
+)
+
+/**
+ * Типизированный ISO 3166-1 alpha-2 код страны производства (например, "US", "KR", "JP").
+ */
+@Serializable
+@JvmInline
+value class CountryCode(val value: String)
+
+/**
+ * Статистика просмотров по конкретной стране.
+ */
+@Serializable
+data class CountryStatDto(
+    val countryCode: CountryCode,
     val watchedCount: Int,
     val percentage: Float
 )

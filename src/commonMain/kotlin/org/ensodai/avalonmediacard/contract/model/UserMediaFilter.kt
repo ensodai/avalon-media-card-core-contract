@@ -29,4 +29,9 @@ sealed interface UserMediaFilter {
     data class ByDecade(
         val decadeKey: String
     ) : UserMediaFilter
+
+    @Serializable
+    data class ByCountry(
+        val countryCode: CountryCode
+    ) : UserMediaFilter
 }

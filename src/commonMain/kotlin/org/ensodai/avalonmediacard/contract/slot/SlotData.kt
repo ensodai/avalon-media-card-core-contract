@@ -34,7 +34,8 @@ sealed interface SlotData {
         val directorImageUrl: String? = null,
         val trailerUrl: String? = null,
         val mediaType: String? = null,
-        val status: String? = null
+        val status: String? = null,
+        val productionCountries: List<String> = emptyList()
     ) : SlotData
 
     @Serializable 

@@ -71,6 +71,7 @@ data class MediaMetadata(
     val genres: List<GenreMetadata> = emptyList(),
     val keywords: List<KeywordMetadata> = emptyList(),
     val productionCompanies: List<ProductionCompanyMetadata> = emptyList(),
+    val productionCountries: List<String> = emptyList(),
     val releaseDate: String? = null,
     val tagline: String? = null,
     val director: String? = null,
