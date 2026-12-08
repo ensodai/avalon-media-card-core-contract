@@ -3,8 +3,8 @@ import java.time.LocalDate
 plugins {
     kotlin("multiplatform") version "2.4.10"
     kotlin("plugin.serialization") version "2.4.10"
-    id("com.android.kotlin.multiplatform.library") version "9.1.1"
-    id("org.jetbrains.kotlinx.rpc.plugin") version "0.10.3"
+    id("com.android.kotlin.multiplatform.library") version "9.5.3"
+    id("org.jetbrains.kotlinx.rpc.plugin") version "0.10.4"
     `maven-publish`
 }
 
@@ -74,20 +74,20 @@ kotlin {
         all {
             languageSettings.optIn("kotlin.uuid.ExperimentalUuidApi")
         }
-        val commonMain by getting {
+        commonMain {
             kotlin.srcDir(generateCoreVersion.map { it.outputs.files.singleFile })
             dependencies {
-                implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.8.0")
-                implementation("org.jetbrains.kotlinx:kotlinx-serialization-cbor:1.8.0")
-                implementation("org.jetbrains.kotlinx:kotlinx-datetime:0.6.1")
-                api("org.jetbrains.kotlinx:kotlinx-rpc-krpc-client:0.10.2")
-                api("org.jetbrains.kotlinx:kotlinx-rpc-krpc-serialization-json:0.10.2")
-                api("org.jetbrains.kotlinx:kotlinx-rpc-krpc-serialization-cbor:0.10.2")
-                implementation("io.ktor:ktor-client-core:3.5.0")
-                api("co.touchlab:kermit:2.1.0")
+                implementation(libs.kotlinx.serialization.json)
+                implementation(libs.kotlinx.serialization.cbor)
+                implementation(libs.kotlinx.datetime)
+                api(libs.kotlinx.rpc.krpc.client)
+                api(libs.kotlinx.rpc.krpc.serialization.json)
+                api(libs.kotlinx.rpc.krpc.serialization.cbor)
+                implementation(libs.ktor.client.core)
+                api(libs.kermit)
             }
         }
-        val commonTest by getting {
+        commonTest {
             dependencies {
                 implementation(kotlin("test"))
             }
