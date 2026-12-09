@@ -1,8 +1,9 @@
 package org.ensodai.avalonmediacard.contract.model
 
 import kotlinx.serialization.Serializable
+import org.ensodai.avalonmediacard.contract.common.UserId
+import org.ensodai.avalonmediacard.contract.common.WatchRoomId
 import kotlin.time.Instant
-import kotlin.uuid.Uuid
 
 @Serializable
 data class ClockSyncPing(
@@ -66,7 +67,7 @@ enum class WatchParticipantIntent {
 
 @Serializable
 data class WatchRoomParticipantDto(
-    val userId: Uuid,
+    val userId: UserId,
     val username: String,
     val role: WatchRoomParticipantRole,
     val isOnline: Boolean = true,
@@ -78,14 +79,14 @@ data class WatchRoomParticipantDto(
 
 @Serializable
 data class WatchRoomDto(
-    val id: Uuid,
+    val id: WatchRoomId,
     val title: String,
     val mediaId: String,
     val mediaType: MediaType,
     val currentSeason: Int? = null,
     val currentEpisode: Int? = null,
     val lastPositionSeconds: Long = 0L,
-    val hostUserId: Uuid,
+    val hostUserId: UserId,
     val sourceType: String? = null,
     val sourceId: String? = null,
     val joinPin: String? = null,
@@ -106,7 +107,7 @@ data class WatchRoomDto(
 
 @Serializable
 data class WatchRoomSummaryDto(
-    val id: Uuid,
+    val id: WatchRoomId,
     val title: String,
     val mediaId: String,
     val mediaType: MediaType,
@@ -193,7 +194,7 @@ sealed interface WatchRoomEvent {
         val anchorServerTime: Instant,
         val season: Int? = null,
         val episode: Int? = null,
-        val triggeredByUserId: Uuid? = null
+        val triggeredByUserId: UserId? = null
     ) : WatchRoomEvent
 
     @Serializable
@@ -203,7 +204,7 @@ sealed interface WatchRoomEvent {
 
     @Serializable
     data class ReactionTriggered(
-        val userId: Uuid,
+        val userId: UserId,
         val username: String,
         val emoji: String
     ) : WatchRoomEvent
@@ -237,7 +238,7 @@ data class SetLobbyStatusRequest(
 
 @Serializable
 data class UpdateRoomSourceRequest(
-    val roomId: Uuid,
+    val roomId: WatchRoomId,
     val sourceType: String,
     val sourceId: String,
     val sourceName: String? = null,
@@ -265,7 +266,7 @@ sealed interface LobbyEvent {
 
     @Serializable
     data class ParticipantRemoved(
-        val userId: Uuid
+        val userId: UserId
     ) : LobbyEvent
 
     @Serializable

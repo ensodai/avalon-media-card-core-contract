@@ -1,11 +1,11 @@
 package org.ensodai.avalonmediacard.contract.model
 
 import kotlinx.serialization.Serializable
-import kotlin.uuid.Uuid
+import org.ensodai.avalonmediacard.contract.common.UserId
 
 @Serializable
 data class UserInfo(
-    val id: Uuid,
+    val id: UserId,
     val username: String,
     val role: UserRole,
     val status: UserStatus = UserStatus.ACTIVE

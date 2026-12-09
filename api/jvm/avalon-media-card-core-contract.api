@@ -559,15 +559,15 @@ public abstract class org/ensodai/avalonmediacard/contract/auth/AuthState {
 
 public final class org/ensodai/avalonmediacard/contract/auth/AuthState$Authorized : org/ensodai/avalonmediacard/contract/auth/AuthState {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/auth/AuthState$Authorized$Companion;
-	public fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/UserRole;)V
-	public final fun component1 ()Lkotlin/uuid/Uuid;
+	public synthetic fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/UserRole;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-RoLsysU ()Lkotlin/uuid/Uuid;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Lorg/ensodai/avalonmediacard/contract/model/UserRole;
-	public final fun copy (Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/UserRole;)Lorg/ensodai/avalonmediacard/contract/auth/AuthState$Authorized;
-	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/auth/AuthState$Authorized;Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/UserRole;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/auth/AuthState$Authorized;
+	public final fun copy-5m1lc88 (Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/UserRole;)Lorg/ensodai/avalonmediacard/contract/auth/AuthState$Authorized;
+	public static synthetic fun copy-5m1lc88$default (Lorg/ensodai/avalonmediacard/contract/auth/AuthState$Authorized;Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/UserRole;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/auth/AuthState$Authorized;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getRole ()Lorg/ensodai/avalonmediacard/contract/model/UserRole;
-	public final fun getUserId ()Lkotlin/uuid/Uuid;
+	public final fun getUserId-RoLsysU ()Lkotlin/uuid/Uuid;
 	public final fun getUsername ()Ljava/lang/String;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
@@ -2374,12 +2374,12 @@ public final class org/ensodai/avalonmediacard/contract/model/LobbyEvent$Initial
 
 public final class org/ensodai/avalonmediacard/contract/model/LobbyEvent$ParticipantRemoved : org/ensodai/avalonmediacard/contract/model/LobbyEvent {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/LobbyEvent$ParticipantRemoved$Companion;
-	public fun <init> (Lkotlin/uuid/Uuid;)V
-	public final fun component1 ()Lkotlin/uuid/Uuid;
-	public final fun copy (Lkotlin/uuid/Uuid;)Lorg/ensodai/avalonmediacard/contract/model/LobbyEvent$ParticipantRemoved;
-	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/LobbyEvent$ParticipantRemoved;Lkotlin/uuid/Uuid;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/LobbyEvent$ParticipantRemoved;
+	public synthetic fun <init> (Lkotlin/uuid/Uuid;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-RoLsysU ()Lkotlin/uuid/Uuid;
+	public final fun copy-8Ki6vzE (Lkotlin/uuid/Uuid;)Lorg/ensodai/avalonmediacard/contract/model/LobbyEvent$ParticipantRemoved;
+	public static synthetic fun copy-8Ki6vzE$default (Lorg/ensodai/avalonmediacard/contract/model/LobbyEvent$ParticipantRemoved;Lkotlin/uuid/Uuid;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/LobbyEvent$ParticipantRemoved;
 	public fun equals (Ljava/lang/Object;)Z
-	public final fun getUserId ()Lkotlin/uuid/Uuid;
+	public final fun getUserId-RoLsysU ()Lkotlin/uuid/Uuid;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }
@@ -3645,19 +3645,19 @@ public final class org/ensodai/avalonmediacard/contract/model/TrailerMetadata$Co
 
 public final class org/ensodai/avalonmediacard/contract/model/UpdateRoomSourceRequest {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/UpdateRoomSourceRequest$Companion;
-	public fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;)V
 	public synthetic fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1 ()Lkotlin/uuid/Uuid;
+	public synthetic fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-MGxKYzc ()Lkotlin/uuid/Uuid;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Ljava/lang/String;
 	public final fun component4 ()Ljava/lang/String;
 	public final fun component5 ()Ljava/lang/Integer;
 	public final fun component6 ()Ljava/lang/Integer;
-	public final fun copy (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;)Lorg/ensodai/avalonmediacard/contract/model/UpdateRoomSourceRequest;
-	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/UpdateRoomSourceRequest;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/UpdateRoomSourceRequest;
+	public final fun copy-EkaBc_U (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;)Lorg/ensodai/avalonmediacard/contract/model/UpdateRoomSourceRequest;
+	public static synthetic fun copy-EkaBc_U$default (Lorg/ensodai/avalonmediacard/contract/model/UpdateRoomSourceRequest;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/UpdateRoomSourceRequest;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getEpisode ()Ljava/lang/Integer;
-	public final fun getRoomId ()Lkotlin/uuid/Uuid;
+	public final fun getRoomId-MGxKYzc ()Lkotlin/uuid/Uuid;
 	public final fun getSeason ()Ljava/lang/Integer;
 	public final fun getSourceId ()Ljava/lang/String;
 	public final fun getSourceName ()Ljava/lang/String;
@@ -3739,16 +3739,16 @@ public final class org/ensodai/avalonmediacard/contract/model/UserEpisodeItem$Co
 
 public final class org/ensodai/avalonmediacard/contract/model/UserInfo {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/UserInfo$Companion;
-	public fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/UserRole;Lorg/ensodai/avalonmediacard/contract/model/UserStatus;)V
 	public synthetic fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/UserRole;Lorg/ensodai/avalonmediacard/contract/model/UserStatus;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1 ()Lkotlin/uuid/Uuid;
+	public synthetic fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/UserRole;Lorg/ensodai/avalonmediacard/contract/model/UserStatus;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-RoLsysU ()Lkotlin/uuid/Uuid;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Lorg/ensodai/avalonmediacard/contract/model/UserRole;
 	public final fun component4 ()Lorg/ensodai/avalonmediacard/contract/model/UserStatus;
-	public final fun copy (Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/UserRole;Lorg/ensodai/avalonmediacard/contract/model/UserStatus;)Lorg/ensodai/avalonmediacard/contract/model/UserInfo;
-	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/UserInfo;Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/UserRole;Lorg/ensodai/avalonmediacard/contract/model/UserStatus;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/UserInfo;
+	public final fun copy-96tp2D0 (Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/UserRole;Lorg/ensodai/avalonmediacard/contract/model/UserStatus;)Lorg/ensodai/avalonmediacard/contract/model/UserInfo;
+	public static synthetic fun copy-96tp2D0$default (Lorg/ensodai/avalonmediacard/contract/model/UserInfo;Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/UserRole;Lorg/ensodai/avalonmediacard/contract/model/UserStatus;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/UserInfo;
 	public fun equals (Ljava/lang/Object;)Z
-	public final fun getId ()Lkotlin/uuid/Uuid;
+	public final fun getId-RoLsysU ()Lkotlin/uuid/Uuid;
 	public final fun getRole ()Lorg/ensodai/avalonmediacard/contract/model/UserRole;
 	public final fun getStatus ()Lorg/ensodai/avalonmediacard/contract/model/UserStatus;
 	public final fun getUsername ()Ljava/lang/String;
@@ -4133,29 +4133,29 @@ public final class org/ensodai/avalonmediacard/contract/model/WatchParticipantIn
 
 public final class org/ensodai/avalonmediacard/contract/model/WatchRoomChatMessageDto {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/WatchRoomChatMessageDto$Companion;
-	public fun <init> (Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JLjava/lang/Integer;Ljava/lang/Integer;Lkotlin/time/Instant;)V
 	public synthetic fun <init> (Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JLjava/lang/Integer;Ljava/lang/Integer;Lkotlin/time/Instant;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JLjava/lang/Integer;Ljava/lang/Integer;Lkotlin/time/Instant;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Lkotlin/uuid/Uuid;
 	public final fun component10 ()Lkotlin/time/Instant;
-	public final fun component2 ()Lkotlin/uuid/Uuid;
-	public final fun component3 ()Lkotlin/uuid/Uuid;
+	public final fun component2-MGxKYzc ()Lkotlin/uuid/Uuid;
+	public final fun component3-RoLsysU ()Lkotlin/uuid/Uuid;
 	public final fun component4 ()Ljava/lang/String;
 	public final fun component5 ()Ljava/lang/String;
 	public final fun component6 ()Ljava/lang/String;
 	public final fun component7 ()J
 	public final fun component8 ()Ljava/lang/Integer;
 	public final fun component9 ()Ljava/lang/Integer;
-	public final fun copy (Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JLjava/lang/Integer;Ljava/lang/Integer;Lkotlin/time/Instant;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomChatMessageDto;
-	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/WatchRoomChatMessageDto;Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JLjava/lang/Integer;Ljava/lang/Integer;Lkotlin/time/Instant;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomChatMessageDto;
+	public final fun copy-oU3NCvk (Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JLjava/lang/Integer;Ljava/lang/Integer;Lkotlin/time/Instant;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomChatMessageDto;
+	public static synthetic fun copy-oU3NCvk$default (Lorg/ensodai/avalonmediacard/contract/model/WatchRoomChatMessageDto;Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JLjava/lang/Integer;Ljava/lang/Integer;Lkotlin/time/Instant;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomChatMessageDto;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getCreatedAt ()Lkotlin/time/Instant;
 	public final fun getEpisode ()Ljava/lang/Integer;
 	public final fun getId ()Lkotlin/uuid/Uuid;
 	public final fun getPlaybackPositionMs ()J
-	public final fun getRoomId ()Lkotlin/uuid/Uuid;
+	public final fun getRoomId-MGxKYzc ()Lkotlin/uuid/Uuid;
 	public final fun getSeason ()Ljava/lang/Integer;
 	public final fun getSenderAvatarUrl ()Ljava/lang/String;
-	public final fun getSenderUserId ()Lkotlin/uuid/Uuid;
+	public final fun getSenderUserId-RoLsysU ()Lkotlin/uuid/Uuid;
 	public final fun getSenderUsername ()Ljava/lang/String;
 	public final fun getText ()Ljava/lang/String;
 	public fun hashCode ()I
@@ -4192,9 +4192,9 @@ public final class org/ensodai/avalonmediacard/contract/model/WatchRoomControlMo
 
 public final class org/ensodai/avalonmediacard/contract/model/WatchRoomDto {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/WatchRoomDto$Companion;
-	public fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/MediaType;Ljava/lang/Integer;Ljava/lang/Integer;JLkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomControlMode;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomStatus;ZLjava/util/List;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPhase;Ljava/lang/String;Ljava/lang/String;)V
 	public synthetic fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/MediaType;Ljava/lang/Integer;Ljava/lang/Integer;JLkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomControlMode;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomStatus;ZLjava/util/List;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPhase;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1 ()Lkotlin/uuid/Uuid;
+	public synthetic fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/MediaType;Ljava/lang/Integer;Ljava/lang/Integer;JLkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomControlMode;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomStatus;ZLjava/util/List;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPhase;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-MGxKYzc ()Lkotlin/uuid/Uuid;
 	public final fun component10 ()Ljava/lang/String;
 	public final fun component11 ()Ljava/lang/String;
 	public final fun component12 ()Lorg/ensodai/avalonmediacard/contract/model/WatchRoomControlMode;
@@ -4210,17 +4210,17 @@ public final class org/ensodai/avalonmediacard/contract/model/WatchRoomDto {
 	public final fun component5 ()Ljava/lang/Integer;
 	public final fun component6 ()Ljava/lang/Integer;
 	public final fun component7 ()J
-	public final fun component8 ()Lkotlin/uuid/Uuid;
+	public final fun component8-RoLsysU ()Lkotlin/uuid/Uuid;
 	public final fun component9 ()Ljava/lang/String;
-	public final fun copy (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/MediaType;Ljava/lang/Integer;Ljava/lang/Integer;JLkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomControlMode;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomStatus;ZLjava/util/List;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPhase;Ljava/lang/String;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomDto;
-	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/WatchRoomDto;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/MediaType;Ljava/lang/Integer;Ljava/lang/Integer;JLkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomControlMode;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomStatus;ZLjava/util/List;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPhase;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomDto;
+	public final fun copy-x5VxYzE (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/MediaType;Ljava/lang/Integer;Ljava/lang/Integer;JLkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomControlMode;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomStatus;ZLjava/util/List;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPhase;Ljava/lang/String;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomDto;
+	public static synthetic fun copy-x5VxYzE$default (Lorg/ensodai/avalonmediacard/contract/model/WatchRoomDto;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/MediaType;Ljava/lang/Integer;Ljava/lang/Integer;JLkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomControlMode;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomStatus;ZLjava/util/List;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPhase;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomDto;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getBackdropUrl ()Ljava/lang/String;
 	public final fun getControlMode ()Lorg/ensodai/avalonmediacard/contract/model/WatchRoomControlMode;
 	public final fun getCurrentEpisode ()Ljava/lang/Integer;
 	public final fun getCurrentSeason ()Ljava/lang/Integer;
-	public final fun getHostUserId ()Lkotlin/uuid/Uuid;
-	public final fun getId ()Lkotlin/uuid/Uuid;
+	public final fun getHostUserId-RoLsysU ()Lkotlin/uuid/Uuid;
+	public final fun getId-MGxKYzc ()Lkotlin/uuid/Uuid;
 	public final fun getJoinPin ()Ljava/lang/String;
 	public final fun getLastPositionSeconds ()J
 	public final fun getMediaId ()Ljava/lang/String;
@@ -4349,15 +4349,15 @@ public final class org/ensodai/avalonmediacard/contract/model/WatchRoomEvent$Par
 
 public final class org/ensodai/avalonmediacard/contract/model/WatchRoomEvent$ReactionTriggered : org/ensodai/avalonmediacard/contract/model/WatchRoomEvent {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/WatchRoomEvent$ReactionTriggered$Companion;
-	public fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;)V
-	public final fun component1 ()Lkotlin/uuid/Uuid;
+	public synthetic fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-RoLsysU ()Lkotlin/uuid/Uuid;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Ljava/lang/String;
-	public final fun copy (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomEvent$ReactionTriggered;
-	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/WatchRoomEvent$ReactionTriggered;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomEvent$ReactionTriggered;
+	public final fun copy-5m1lc88 (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomEvent$ReactionTriggered;
+	public static synthetic fun copy-5m1lc88$default (Lorg/ensodai/avalonmediacard/contract/model/WatchRoomEvent$ReactionTriggered;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomEvent$ReactionTriggered;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getEmoji ()Ljava/lang/String;
-	public final fun getUserId ()Lkotlin/uuid/Uuid;
+	public final fun getUserId-RoLsysU ()Lkotlin/uuid/Uuid;
 	public final fun getUsername ()Ljava/lang/String;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
@@ -4388,22 +4388,22 @@ public final class org/ensodai/avalonmediacard/contract/model/WatchRoomEvent$Ret
 
 public final class org/ensodai/avalonmediacard/contract/model/WatchRoomEvent$SyncState : org/ensodai/avalonmediacard/contract/model/WatchRoomEvent {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/WatchRoomEvent$SyncState$Companion;
-	public fun <init> (ZJLkotlin/time/Instant;Ljava/lang/Integer;Ljava/lang/Integer;Lkotlin/uuid/Uuid;)V
 	public synthetic fun <init> (ZJLkotlin/time/Instant;Ljava/lang/Integer;Ljava/lang/Integer;Lkotlin/uuid/Uuid;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public synthetic fun <init> (ZJLkotlin/time/Instant;Ljava/lang/Integer;Ljava/lang/Integer;Lkotlin/uuid/Uuid;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Z
 	public final fun component2 ()J
 	public final fun component3 ()Lkotlin/time/Instant;
 	public final fun component4 ()Ljava/lang/Integer;
 	public final fun component5 ()Ljava/lang/Integer;
-	public final fun component6 ()Lkotlin/uuid/Uuid;
-	public final fun copy (ZJLkotlin/time/Instant;Ljava/lang/Integer;Ljava/lang/Integer;Lkotlin/uuid/Uuid;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomEvent$SyncState;
-	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/WatchRoomEvent$SyncState;ZJLkotlin/time/Instant;Ljava/lang/Integer;Ljava/lang/Integer;Lkotlin/uuid/Uuid;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomEvent$SyncState;
+	public final fun component6-sMtGUjU ()Lkotlin/uuid/Uuid;
+	public final fun copy-mMU2pqA (ZJLkotlin/time/Instant;Ljava/lang/Integer;Ljava/lang/Integer;Lkotlin/uuid/Uuid;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomEvent$SyncState;
+	public static synthetic fun copy-mMU2pqA$default (Lorg/ensodai/avalonmediacard/contract/model/WatchRoomEvent$SyncState;ZJLkotlin/time/Instant;Ljava/lang/Integer;Ljava/lang/Integer;Lkotlin/uuid/Uuid;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomEvent$SyncState;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getAnchorPositionMs ()J
 	public final fun getAnchorServerTime ()Lkotlin/time/Instant;
 	public final fun getEpisode ()Ljava/lang/Integer;
 	public final fun getSeason ()Ljava/lang/Integer;
-	public final fun getTriggeredByUserId ()Lkotlin/uuid/Uuid;
+	public final fun getTriggeredByUserId-sMtGUjU ()Lkotlin/uuid/Uuid;
 	public fun hashCode ()I
 	public final fun isPlaying ()Z
 	public fun toString ()Ljava/lang/String;
@@ -4453,9 +4453,9 @@ public final class org/ensodai/avalonmediacard/contract/model/WatchRoomEvent$Sys
 
 public final class org/ensodai/avalonmediacard/contract/model/WatchRoomParticipantDto {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantDto$Companion;
-	public fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantRole;ZLorg/ensodai/avalonmediacard/contract/model/WatchRoomPlaybackState;ZLorg/ensodai/avalonmediacard/contract/model/WatchParticipantIntent;Ljava/lang/String;)V
 	public synthetic fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantRole;ZLorg/ensodai/avalonmediacard/contract/model/WatchRoomPlaybackState;ZLorg/ensodai/avalonmediacard/contract/model/WatchParticipantIntent;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1 ()Lkotlin/uuid/Uuid;
+	public synthetic fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantRole;ZLorg/ensodai/avalonmediacard/contract/model/WatchRoomPlaybackState;ZLorg/ensodai/avalonmediacard/contract/model/WatchParticipantIntent;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-RoLsysU ()Lkotlin/uuid/Uuid;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantRole;
 	public final fun component4 ()Z
@@ -4463,14 +4463,14 @@ public final class org/ensodai/avalonmediacard/contract/model/WatchRoomParticipa
 	public final fun component6 ()Z
 	public final fun component7 ()Lorg/ensodai/avalonmediacard/contract/model/WatchParticipantIntent;
 	public final fun component8 ()Ljava/lang/String;
-	public final fun copy (Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantRole;ZLorg/ensodai/avalonmediacard/contract/model/WatchRoomPlaybackState;ZLorg/ensodai/avalonmediacard/contract/model/WatchParticipantIntent;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantDto;
-	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantDto;Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantRole;ZLorg/ensodai/avalonmediacard/contract/model/WatchRoomPlaybackState;ZLorg/ensodai/avalonmediacard/contract/model/WatchParticipantIntent;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantDto;
+	public final fun copy-BiDV9r0 (Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantRole;ZLorg/ensodai/avalonmediacard/contract/model/WatchRoomPlaybackState;ZLorg/ensodai/avalonmediacard/contract/model/WatchParticipantIntent;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantDto;
+	public static synthetic fun copy-BiDV9r0$default (Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantDto;Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantRole;ZLorg/ensodai/avalonmediacard/contract/model/WatchRoomPlaybackState;ZLorg/ensodai/avalonmediacard/contract/model/WatchParticipantIntent;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantDto;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getAvatarUrl ()Ljava/lang/String;
 	public final fun getIntent ()Lorg/ensodai/avalonmediacard/contract/model/WatchParticipantIntent;
 	public final fun getPlaybackState ()Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPlaybackState;
 	public final fun getRole ()Lorg/ensodai/avalonmediacard/contract/model/WatchRoomParticipantRole;
-	public final fun getUserId ()Lkotlin/uuid/Uuid;
+	public final fun getUserId-RoLsysU ()Lkotlin/uuid/Uuid;
 	public final fun getUsername ()Ljava/lang/String;
 	public fun hashCode ()I
 	public final fun isOnline ()Z
@@ -4555,9 +4555,9 @@ public final class org/ensodai/avalonmediacard/contract/model/WatchRoomStatus$Co
 
 public final class org/ensodai/avalonmediacard/contract/model/WatchRoomSummaryDto {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/WatchRoomSummaryDto$Companion;
-	public fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/MediaType;Ljava/lang/Integer;Ljava/lang/Integer;JLjava/lang/String;ZLorg/ensodai/avalonmediacard/contract/model/WatchRoomStatus;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPhase;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 	public synthetic fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/MediaType;Ljava/lang/Integer;Ljava/lang/Integer;JLjava/lang/String;ZLorg/ensodai/avalonmediacard/contract/model/WatchRoomStatus;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPhase;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-	public final fun component1 ()Lkotlin/uuid/Uuid;
+	public synthetic fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/MediaType;Ljava/lang/Integer;Ljava/lang/Integer;JLjava/lang/String;ZLorg/ensodai/avalonmediacard/contract/model/WatchRoomStatus;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPhase;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-MGxKYzc ()Lkotlin/uuid/Uuid;
 	public final fun component10 ()Lorg/ensodai/avalonmediacard/contract/model/WatchRoomStatus;
 	public final fun component11 ()Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPhase;
 	public final fun component12 ()Ljava/util/List;
@@ -4573,13 +4573,13 @@ public final class org/ensodai/avalonmediacard/contract/model/WatchRoomSummaryDt
 	public final fun component7 ()J
 	public final fun component8 ()Ljava/lang/String;
 	public final fun component9 ()Z
-	public final fun copy (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/MediaType;Ljava/lang/Integer;Ljava/lang/Integer;JLjava/lang/String;ZLorg/ensodai/avalonmediacard/contract/model/WatchRoomStatus;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPhase;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomSummaryDto;
-	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/WatchRoomSummaryDto;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/MediaType;Ljava/lang/Integer;Ljava/lang/Integer;JLjava/lang/String;ZLorg/ensodai/avalonmediacard/contract/model/WatchRoomStatus;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPhase;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomSummaryDto;
+	public final fun copy-RM_oLxE (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/MediaType;Ljava/lang/Integer;Ljava/lang/Integer;JLjava/lang/String;ZLorg/ensodai/avalonmediacard/contract/model/WatchRoomStatus;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPhase;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomSummaryDto;
+	public static synthetic fun copy-RM_oLxE$default (Lorg/ensodai/avalonmediacard/contract/model/WatchRoomSummaryDto;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/MediaType;Ljava/lang/Integer;Ljava/lang/Integer;JLjava/lang/String;ZLorg/ensodai/avalonmediacard/contract/model/WatchRoomStatus;Lorg/ensodai/avalonmediacard/contract/model/WatchRoomPhase;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/WatchRoomSummaryDto;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getBackdropUrl ()Ljava/lang/String;
 	public final fun getCurrentEpisode ()Ljava/lang/Integer;
 	public final fun getCurrentSeason ()Ljava/lang/Integer;
-	public final fun getId ()Lkotlin/uuid/Uuid;
+	public final fun getId-MGxKYzc ()Lkotlin/uuid/Uuid;
 	public final fun getJoinPin ()Ljava/lang/String;
 	public final fun getLastPositionSeconds ()J
 	public final fun getMediaId ()Ljava/lang/String;
@@ -6299,48 +6299,48 @@ public final class org/ensodai/avalonmediacard/contract/rpc/UserSettingsRpcServi
 }
 
 public abstract interface class org/ensodai/avalonmediacard/contract/rpc/WatchPartyRpcService {
-	public abstract fun closeRoom (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun closeRoom-KdKYXJk (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun createRoom (Lorg/ensodai/avalonmediacard/contract/model/CreateRoomRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public abstract fun getRoomChatHistory (Lkotlin/uuid/Uuid;Ljava/lang/Integer;Ljava/lang/Integer;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun getRoomChatHistory-5Xy3mEA (Lkotlin/uuid/Uuid;Ljava/lang/Integer;Ljava/lang/Integer;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun getSavedRoomsForMedia (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun getUserRooms (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public abstract fun joinRoomById (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun joinRoomById-KdKYXJk (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun joinRoomByPin (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public abstract fun leaveRoom (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public abstract fun sendChatMessage (Lkotlin/uuid/Uuid;Ljava/lang/String;JLkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public abstract fun sendPlaybackCommand (Lkotlin/uuid/Uuid;Lorg/ensodai/avalonmediacard/contract/model/RoomPlaybackCommand;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public abstract fun sendReaction (Lkotlin/uuid/Uuid;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public abstract fun setLobbyStatus (Lkotlin/uuid/Uuid;Lorg/ensodai/avalonmediacard/contract/model/SetLobbyStatusRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public abstract fun streamLobbyState (Lkotlin/uuid/Uuid;)Lkotlinx/coroutines/flow/Flow;
-	public abstract fun streamRoomEvents (Lkotlin/uuid/Uuid;)Lkotlinx/coroutines/flow/Flow;
+	public abstract fun leaveRoom-KdKYXJk (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun sendChatMessage-5Xy3mEA (Lkotlin/uuid/Uuid;Ljava/lang/String;JLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun sendPlaybackCommand-XGfTFvs (Lkotlin/uuid/Uuid;Lorg/ensodai/avalonmediacard/contract/model/RoomPlaybackCommand;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun sendReaction-XGfTFvs (Lkotlin/uuid/Uuid;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun setLobbyStatus-XGfTFvs (Lkotlin/uuid/Uuid;Lorg/ensodai/avalonmediacard/contract/model/SetLobbyStatusRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun streamLobbyState-q6BeXxI (Lkotlin/uuid/Uuid;)Lkotlinx/coroutines/flow/Flow;
+	public abstract fun streamRoomEvents-q6BeXxI (Lkotlin/uuid/Uuid;)Lkotlinx/coroutines/flow/Flow;
 	public abstract fun streamSavedRoomsForMedia (Ljava/lang/String;)Lkotlinx/coroutines/flow/Flow;
 	public abstract fun streamUserRooms ()Lkotlinx/coroutines/flow/Flow;
 	public abstract fun syncClock (Lorg/ensodai/avalonmediacard/contract/model/ClockSyncPing;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public abstract fun triggerStartPlayback (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun triggerStartPlayback-KdKYXJk (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun updateRoomSource (Lorg/ensodai/avalonmediacard/contract/model/UpdateRoomSourceRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 }
 
 public final class org/ensodai/avalonmediacard/contract/rpc/WatchPartyRpcService$$rpcServiceStub : org/ensodai/avalonmediacard/contract/rpc/WatchPartyRpcService {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/rpc/WatchPartyRpcService$$rpcServiceStub$Companion;
 	public fun <init> (JLkotlinx/rpc/RpcClient;)V
-	public fun closeRoom (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun closeRoom-KdKYXJk (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun createRoom (Lorg/ensodai/avalonmediacard/contract/model/CreateRoomRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public fun getRoomChatHistory (Lkotlin/uuid/Uuid;Ljava/lang/Integer;Ljava/lang/Integer;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun getRoomChatHistory-5Xy3mEA (Lkotlin/uuid/Uuid;Ljava/lang/Integer;Ljava/lang/Integer;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun getSavedRoomsForMedia (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun getUserRooms (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public fun joinRoomById (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun joinRoomById-KdKYXJk (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun joinRoomByPin (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public fun leaveRoom (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public fun sendChatMessage (Lkotlin/uuid/Uuid;Ljava/lang/String;JLkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public fun sendPlaybackCommand (Lkotlin/uuid/Uuid;Lorg/ensodai/avalonmediacard/contract/model/RoomPlaybackCommand;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public fun sendReaction (Lkotlin/uuid/Uuid;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public fun setLobbyStatus (Lkotlin/uuid/Uuid;Lorg/ensodai/avalonmediacard/contract/model/SetLobbyStatusRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public fun streamLobbyState (Lkotlin/uuid/Uuid;)Lkotlinx/coroutines/flow/Flow;
-	public fun streamRoomEvents (Lkotlin/uuid/Uuid;)Lkotlinx/coroutines/flow/Flow;
+	public fun leaveRoom-KdKYXJk (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun sendChatMessage-5Xy3mEA (Lkotlin/uuid/Uuid;Ljava/lang/String;JLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun sendPlaybackCommand-XGfTFvs (Lkotlin/uuid/Uuid;Lorg/ensodai/avalonmediacard/contract/model/RoomPlaybackCommand;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun sendReaction-XGfTFvs (Lkotlin/uuid/Uuid;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun setLobbyStatus-XGfTFvs (Lkotlin/uuid/Uuid;Lorg/ensodai/avalonmediacard/contract/model/SetLobbyStatusRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun streamLobbyState-q6BeXxI (Lkotlin/uuid/Uuid;)Lkotlinx/coroutines/flow/Flow;
+	public fun streamRoomEvents-q6BeXxI (Lkotlin/uuid/Uuid;)Lkotlinx/coroutines/flow/Flow;
 	public fun streamSavedRoomsForMedia (Ljava/lang/String;)Lkotlinx/coroutines/flow/Flow;
 	public fun streamUserRooms ()Lkotlinx/coroutines/flow/Flow;
 	public fun syncClock (Lorg/ensodai/avalonmediacard/contract/model/ClockSyncPing;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
-	public fun triggerStartPlayback (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun triggerStartPlayback-KdKYXJk (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun updateRoomSource (Lorg/ensodai/avalonmediacard/contract/model/UpdateRoomSourceRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 }
 
