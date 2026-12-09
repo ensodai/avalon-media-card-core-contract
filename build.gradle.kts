@@ -1,3 +1,4 @@
+import org.jetbrains.kotlin.gradle.ExperimentalKotlinGradlePluginApi
 import java.time.LocalDate
 
 plugins {
@@ -49,6 +50,11 @@ val generateCoreVersion = tasks.register("generateCoreVersion") {
 
 kotlin {
     jvmToolchain(21)
+
+    @OptIn(ExperimentalKotlinGradlePluginApi::class)
+    compilerOptions {
+        freeCompilerArgs.add("-Xreturn-value-checker=full")
+    }
 
     android {
         namespace = "org.ensodai.avalonmediacard.contract"
