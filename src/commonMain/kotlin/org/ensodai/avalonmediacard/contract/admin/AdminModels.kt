@@ -1,6 +1,7 @@
 package org.ensodai.avalonmediacard.contract.admin
 
 import kotlinx.serialization.Serializable
+import org.ensodai.avalonmediacard.contract.common.UserId
 import org.ensodai.avalonmediacard.contract.model.UserRole
 import org.ensodai.avalonmediacard.contract.model.UserStatus
 
@@ -23,7 +24,7 @@ data class AdminActionResponse(
 
 @Serializable
 data class UserDto(
-    val id: String,
+    val id: UserId,
     val username: String,
     val role: UserRole,
     val status: UserStatus

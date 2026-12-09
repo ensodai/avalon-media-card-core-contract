@@ -1,6 +1,8 @@
 package org.ensodai.avalonmediacard.contract.model
 
 import kotlinx.serialization.Serializable
+import org.ensodai.avalonmediacard.contract.common.GenreId
+import org.ensodai.avalonmediacard.contract.common.Iso3166CountryCode
 
 @Serializable
 sealed interface UserMediaFilter {
@@ -17,7 +19,7 @@ sealed interface UserMediaFilter {
 
     @Serializable
     data class ByGenre(
-        val genreId: Int
+        val genreId: GenreId
     ) : UserMediaFilter
 
     @Serializable
@@ -32,6 +34,6 @@ sealed interface UserMediaFilter {
 
     @Serializable
     data class ByCountry(
-        val countryCode: CountryCode
+        val countryCode: Iso3166CountryCode
     ) : UserMediaFilter
 }

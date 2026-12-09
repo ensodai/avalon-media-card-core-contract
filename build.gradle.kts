@@ -1,4 +1,5 @@
 import org.jetbrains.kotlin.gradle.ExperimentalKotlinGradlePluginApi
+import org.jetbrains.kotlin.gradle.dsl.abi.ExperimentalAbiValidation
 import java.time.LocalDate
 
 plugins {
@@ -55,6 +56,9 @@ kotlin {
     compilerOptions {
         freeCompilerArgs.add("-Xreturn-value-checker=full")
     }
+
+    @OptIn(ExperimentalAbiValidation::class)
+    abiValidation()
 
     android {
         namespace = "org.ensodai.avalonmediacard.contract"

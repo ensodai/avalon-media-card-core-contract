@@ -1,6 +1,7 @@
 package org.ensodai.avalonmediacard.contract.admin
 
 import kotlinx.serialization.Serializable
+import org.ensodai.avalonmediacard.contract.common.PluginId
 
 @Serializable
 enum class ProxyType {
@@ -10,7 +11,7 @@ enum class ProxyType {
 
 @Serializable
 data class PluginProxySettingDto(
-    val pluginId: String,
+    val pluginId: PluginId,
     val pluginName: String,
     val pluginVersion: String,
     val isEnabled: Boolean = false,
@@ -23,7 +24,7 @@ data class PluginProxySettingDto(
 
 @Serializable
 data class UpdatePluginProxyRequest(
-    val pluginId: String,
+    val pluginId: PluginId,
     val isEnabled: Boolean,
     val type: ProxyType = ProxyType.HTTP,
     val host: String,

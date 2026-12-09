@@ -14,6 +14,7 @@ import org.ensodai.avalonmediacard.contract.admin.UpdateProwlarrSettingsRequest
 import org.ensodai.avalonmediacard.contract.admin.UpdateTmdbSettingsRequest
 import org.ensodai.avalonmediacard.contract.admin.UpdateTorrServerSettingsRequest
 import org.ensodai.avalonmediacard.contract.admin.UserDto
+import org.ensodai.avalonmediacard.contract.common.UserId
 import org.ensodai.avalonmediacard.contract.model.UserRole
 import org.ensodai.avalonmediacard.contract.model.UserStatus
 
@@ -22,10 +23,10 @@ interface AdminRpcService {
     suspend fun uploadPlugin(fileName: String, fileContent: ByteArray): Boolean
     suspend fun createUser(request: CreateUserRequest): AdminActionResponse
     suspend fun getUsers(): List<UserDto>
-    suspend fun updateUserStatus(userId: String, status: UserStatus): AdminActionResponse
-    suspend fun updateUserRole(userId: String, role: UserRole): AdminActionResponse
-    suspend fun resetUserPassword(userId: String, newPasswordRaw: String): AdminActionResponse
-    suspend fun deleteUser(userId: String): AdminActionResponse
+    suspend fun updateUserStatus(userId: UserId, status: UserStatus): AdminActionResponse
+    suspend fun updateUserRole(userId: UserId, role: UserRole): AdminActionResponse
+    suspend fun resetUserPassword(userId: UserId, newPasswordRaw: String): AdminActionResponse
+    suspend fun deleteUser(userId: UserId): AdminActionResponse
     
     suspend fun getGlobalIntegrationSettings(): GlobalIntegrationSettingsDto
     suspend fun updateGlobalIntegrationSettings(request: UpdateGlobalIntegrationSettingsRequest): AdminActionResponse
