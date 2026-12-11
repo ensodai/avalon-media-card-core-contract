@@ -1316,6 +1316,875 @@ public final class org/ensodai/avalonmediacard/contract/model/AffinityVector$Com
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
+public abstract interface class org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Companion;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Connected : org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Connected$Companion;
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Connected;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Connected;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Connected;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getModel ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Connected$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Connected$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Connected;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Connected;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Connected$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$EmptyResponse : org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$EmptyResponse$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$EmptyResponse;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$EmptyResponse;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$EmptyResponse;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFinishReason ()Ljava/lang/String;
+	public final fun getModel ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$EmptyResponse$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$EmptyResponse$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$EmptyResponse;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$EmptyResponse;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$EmptyResponse$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Failed : org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Failed$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Failed;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Failed;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Failed;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDetail ()Ljava/lang/String;
+	public final fun getErrorCode ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Failed$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Failed$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Failed;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Failed;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Failed$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$MissingCredentials : org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$MissingCredentials;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiInputSourceDto {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceDto$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;I)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;
+	public final fun component4 ()I
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;I)Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceDto;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceDto;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;IILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceDto;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getId ()Ljava/lang/String;
+	public final fun getItemCount ()I
+	public final fun getKind ()Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiInputSourceDto$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceDto$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceDto;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceDto;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiInputSourceDto$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiInputSourceKind : java/lang/Enum {
+	public static final field CUSTOM_LIST Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind$Companion;
+	public static final field HIGH_RATED Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;
+	public static final field PLANNED Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;
+	public static final field RECENT_WATCHED Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;
+	public static fun values ()[Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiInputSourceKind$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiModelRoutingDto {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBalancedModel ()Ljava/lang/String;
+	public final fun getCriticModel ()Ljava/lang/String;
+	public final fun getDeepModel ()Ljava/lang/String;
+	public final fun getFastModel ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiModelRoutingDto$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiModelRoutingDto$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiProviderType : java/lang/Enum {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiProviderType$Companion;
+	public static final field GEMINI Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public static final field OPENROUTER Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public static final field VERTEX_AI Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public static fun values ()[Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiProviderType$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationCardDto {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationCardDto$Companion;
+	public fun <init> (ILorg/ensodai/avalonmediacard/contract/model/EntityType;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;DILorg/ensodai/avalonmediacard/contract/model/AiRecommendationSlotCategory;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+	public final fun component1 ()I
+	public final fun component10 ()Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSlotCategory;
+	public final fun component11 ()Ljava/lang/String;
+	public final fun component12 ()Ljava/lang/String;
+	public final fun component13 ()Ljava/lang/String;
+	public final fun component14 ()Ljava/util/List;
+	public final fun component2 ()Lorg/ensodai/avalonmediacard/contract/model/EntityType;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()I
+	public final fun component6 ()Ljava/lang/String;
+	public final fun component7 ()Ljava/lang/String;
+	public final fun component8 ()D
+	public final fun component9 ()I
+	public final fun copy (ILorg/ensodai/avalonmediacard/contract/model/EntityType;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;DILorg/ensodai/avalonmediacard/contract/model/AiRecommendationSlotCategory;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationCardDto;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationCardDto;ILorg/ensodai/avalonmediacard/contract/model/EntityType;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;DILorg/ensodai/avalonmediacard/contract/model/AiRecommendationSlotCategory;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationCardDto;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAnchorInputTitles ()Ljava/util/List;
+	public final fun getBackdropPath ()Ljava/lang/String;
+	public final fun getFreshTwist ()Ljava/lang/String;
+	public final fun getHookBadge ()Ljava/lang/String;
+	public final fun getMediaType ()Lorg/ensodai/avalonmediacard/contract/model/EntityType;
+	public final fun getOriginalTitle ()Ljava/lang/String;
+	public final fun getPosterPath ()Ljava/lang/String;
+	public final fun getReleaseYear ()I
+	public final fun getSlotCategory ()Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSlotCategory;
+	public final fun getTitle ()Ljava/lang/String;
+	public final fun getTmdbId ()I
+	public final fun getVoteAverage ()D
+	public final fun getVoteCount ()I
+	public final fun getWhyItFits ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecommendationCardDto$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationCardDto$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationCardDto;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationCardDto;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationCardDto$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public abstract interface class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$Companion;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public abstract interface class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RequestError : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RequestError$Companion;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RequestError$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RequestError$EmptyInput : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RequestError {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RequestError$EmptyInput;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RequestError$KeyNotConfigured : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RequestError {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RequestError$KeyNotConfigured;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RequestError$TmdbHydrationFailed : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RequestError {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RequestError$TmdbHydrationFailed;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RequestError$Unauthorized : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RequestError {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RequestError$Unauthorized;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public abstract interface class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$Companion;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$InvalidModelJson : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$InvalidModelJson$Companion;
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$InvalidModelJson;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$InvalidModelJson;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$InvalidModelJson;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getStageName ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$InvalidModelJson$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$InvalidModelJson$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$InvalidModelJson;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$InvalidModelJson;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$InvalidModelJson$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$OutputTruncated : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$OutputTruncated$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$OutputTruncated;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$OutputTruncated;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$OutputTruncated;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDetail ()Ljava/lang/String;
+	public final fun getStageName ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$OutputTruncated$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$OutputTruncated$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$OutputTruncated;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$OutputTruncated;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$OutputTruncated$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$ProviderError : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$ProviderError$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$ProviderError;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$ProviderError;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$ProviderError;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDetail ()Ljava/lang/String;
+	public final fun getErrorCode ()Ljava/lang/String;
+	public final fun getStageName ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$ProviderError$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$ProviderError$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$ProviderError;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$ProviderError;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$ProviderError$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$UnexpectedPipelineError : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$UnexpectedPipelineError$Companion;
+	public fun <init> (Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$UnexpectedPipelineError;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$UnexpectedPipelineError;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$UnexpectedPipelineError;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getDetail ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$UnexpectedPipelineError$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$UnexpectedPipelineError$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$UnexpectedPipelineError;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$UnexpectedPipelineError;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$RuntimeError$UnexpectedPipelineError$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public abstract interface class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$Companion;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$CardGenerationEmpty : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$CardGenerationEmpty;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$CriticRejectedAll : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$CriticRejectedAll;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$DecompositionEmpty : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$DecompositionEmpty;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$NoGroundedCandidates : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$NoGroundedCandidates;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$ProfileEmpty : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$ProfileEmpty;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$ResearchersFailed : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$ResearchersFailed;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$StrategyEmpty : org/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure$StageError$StrategyEmpty;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationInputItemDto {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationInputItemDto$Companion;
+	public fun <init> (Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/EntityType;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lorg/ensodai/avalonmediacard/contract/model/EntityType;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Ljava/lang/Integer;
+	public final fun copy (Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/EntityType;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationInputItemDto;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationInputItemDto;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/EntityType;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationInputItemDto;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getMediaId ()Ljava/lang/String;
+	public final fun getMediaType ()Lorg/ensodai/avalonmediacard/contract/model/EntityType;
+	public final fun getPosterPath ()Ljava/lang/String;
+	public final fun getReleaseYear ()Ljava/lang/Integer;
+	public final fun getTitle ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecommendationInputItemDto$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationInputItemDto$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationInputItemDto;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationInputItemDto;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationInputItemDto$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public abstract interface class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Companion;
+	public abstract fun getSessionId ()Ljava/lang/String;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Completed : org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Completed$Companion;
+	public fun <init> (Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionDto;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionDto;
+	public final fun copy (Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionDto;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Completed;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Completed;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionDto;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Completed;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getSession ()Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionDto;
+	public fun getSessionId ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Completed$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Completed$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Completed;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Completed;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Completed$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticSummary : org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticSummary$Companion;
+	public fun <init> (Ljava/lang/String;II)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun copy (Ljava/lang/String;II)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticSummary;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticSummary;Ljava/lang/String;IIILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticSummary;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getPassedCount ()I
+	public final fun getRejectedCount ()I
+	public fun getSessionId ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticSummary$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticSummary$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticSummary;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticSummary;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticSummary$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Failed : org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Failed$Companion;
+	public fun <init> (Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure;
+	public final fun copy (Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Failed;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Failed;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Failed;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFailure ()Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationFailure;
+	public fun getSessionId ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Failed$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Failed$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Failed;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Failed;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Failed$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$RedThreadDiscovered : org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$RedThreadDiscovered$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$RedThreadDiscovered;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$RedThreadDiscovered;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$RedThreadDiscovered;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getSessionId ()Ljava/lang/String;
+	public final fun getSummary ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$RedThreadDiscovered$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$RedThreadDiscovered$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$RedThreadDiscovered;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$RedThreadDiscovered;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$RedThreadDiscovered$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$TmdbGroundingStats : org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$TmdbGroundingStats$Companion;
+	public fun <init> (Ljava/lang/String;III)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()I
+	public final fun component3 ()I
+	public final fun component4 ()I
+	public final fun copy (Ljava/lang/String;III)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$TmdbGroundingStats;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$TmdbGroundingStats;Ljava/lang/String;IIIILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$TmdbGroundingStats;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFilteredOutCount ()I
+	public fun getSessionId ()Ljava/lang/String;
+	public final fun getTotalCandidates ()I
+	public final fun getVerifiedCount ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$TmdbGroundingStats$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$TmdbGroundingStats$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$TmdbGroundingStats;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$TmdbGroundingStats;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$TmdbGroundingStats$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$WaveStarted : org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$WaveStarted$Companion;
+	public fun <init> (Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave;
+	public final fun copy (Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$WaveStarted;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$WaveStarted;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$WaveStarted;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getSessionId ()Ljava/lang/String;
+	public final fun getWave ()Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$WaveStarted$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$WaveStarted$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$WaveStarted;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$WaveStarted;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$WaveStarted$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationSessionDto {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionDto$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionStatus;Ljava/lang/String;ZJ)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component10 ()Z
+	public final fun component11 ()J
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Ljava/util/List;
+	public final fun component6 ()Ljava/lang/String;
+	public final fun component7 ()Ljava/util/List;
+	public final fun component8 ()Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionStatus;
+	public final fun component9 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionStatus;Ljava/lang/String;ZJ)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionDto;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionDto;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/util/List;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionStatus;Ljava/lang/String;ZJILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionDto;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCards ()Ljava/util/List;
+	public final fun getCreatedAtEpochMs ()J
+	public final fun getErrorMessage ()Ljava/lang/String;
+	public final fun getId ()Ljava/lang/String;
+	public final fun getInputItems ()Ljava/util/List;
+	public final fun getRedThreadSummary ()Ljava/lang/String;
+	public final fun getStatus ()Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionStatus;
+	public final fun getTargetMediaType ()Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType;
+	public final fun getTitle ()Ljava/lang/String;
+	public final fun getUserNote ()Ljava/lang/String;
+	public fun hashCode ()I
+	public final fun isCollapsed ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecommendationSessionDto$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionDto$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionDto;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionDto;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationSessionDto$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationSessionStatus : java/lang/Enum {
+	public static final field CANCELLED Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionStatus;
+	public static final field COMPLETED Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionStatus;
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionStatus$Companion;
+	public static final field FAILED Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionStatus;
+	public static final field RUNNING Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionStatus;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionStatus;
+	public static fun values ()[Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSessionStatus;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationSessionStatus$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationSlotCategory : java/lang/Enum {
+	public static final field CLEVER_INVERSION Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSlotCategory;
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSlotCategory$Companion;
+	public static final field EXACT_NERVE_HIT Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSlotCategory;
+	public static final field HIDDEN_GEM_CLASSIC Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSlotCategory;
+	public static final field LATERAL_GENRE_SHIFT Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSlotCategory;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSlotCategory;
+	public static fun values ()[Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationSlotCategory;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationSlotCategory$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationWave : java/lang/Enum {
+	public static final field CARD_WRITING Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave;
+	public static final field CRITIC_PORTFOLIO Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave;
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave$Companion;
+	public static final field NARRATIVE_DNA Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave;
+	public static final field RED_THREAD Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave;
+	public static final field RESEARCHERS Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave;
+	public static final field SEARCH_STRATEGY Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave;
+	public static final field TMDB_GROUNDING Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave;
+	public static final field TMDB_HYDRATION Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public final fun getStepIndex ()I
+	public static fun valueOf (Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave;
+	public static fun values ()[Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationWave;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationWave$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiSettingsStateDto {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiSettingsStateDto$Companion;
+	public fun <init> (Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;ZZZLorg/ensodai/avalonmediacard/contract/model/AiProviderType;ZLjava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;ZZLjava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;)V
+	public final fun component1 ()Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public final fun component10 ()Z
+	public final fun component11 ()Z
+	public final fun component12 ()Ljava/lang/String;
+	public final fun component13 ()Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;
+	public final fun component2 ()Z
+	public final fun component3 ()Z
+	public final fun component4 ()Z
+	public final fun component5 ()Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public final fun component6 ()Z
+	public final fun component7 ()Ljava/lang/String;
+	public final fun component8 ()Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;
+	public final fun component9 ()Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public final fun copy (Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;ZZZLorg/ensodai/avalonmediacard/contract/model/AiProviderType;ZLjava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;ZZLjava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;)Lorg/ensodai/avalonmediacard/contract/model/AiSettingsStateDto;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiSettingsStateDto;Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;ZZZLorg/ensodai/avalonmediacard/contract/model/AiProviderType;ZLjava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;ZZLjava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiSettingsStateDto;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getAdminModels ()Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;
+	public final fun getAdminProvider ()Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public final fun getAdminShareWithUsers ()Z
+	public final fun getAdminVertexLocation ()Ljava/lang/String;
+	public final fun getEffectiveProvider ()Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public final fun getHasAdminKey ()Z
+	public final fun getHasEffectiveKey ()Z
+	public final fun getHasPersonalKey ()Z
+	public final fun getPersonalModels ()Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;
+	public final fun getPersonalProvider ()Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public final fun getPersonalVertexLocation ()Ljava/lang/String;
+	public fun hashCode ()I
+	public final fun isAdmin ()Z
+	public final fun isUsingAdminSharedKey ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiSettingsStateDto$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiSettingsStateDto$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiSettingsStateDto;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiSettingsStateDto;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiSettingsStateDto$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiTargetMediaType : java/lang/Enum {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType$Companion;
+	public static final field MIXED Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType;
+	public static final field MOVIE Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType;
+	public static final field TV Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType;
+	public static fun values ()[Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiTargetMediaType$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class org/ensodai/avalonmediacard/contract/model/ArchetypeDto {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/ArchetypeDto$Companion;
 	public fun <init> (Lorg/ensodai/avalonmediacard/contract/model/ArchetypeType;Ljava/util/List;)V
@@ -3351,6 +4220,41 @@ public final class org/ensodai/avalonmediacard/contract/model/SidebarItemType$Co
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
+public final class org/ensodai/avalonmediacard/contract/model/StartAiRecommendationRequest {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/StartAiRecommendationRequest$Companion;
+	public fun <init> (Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType;Ljava/util/List;Ljava/lang/String;Z)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType;
+	public final fun component3 ()Ljava/util/List;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Z
+	public final fun copy (Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType;Ljava/util/List;Ljava/lang/String;Z)Lorg/ensodai/avalonmediacard/contract/model/StartAiRecommendationRequest;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/StartAiRecommendationRequest;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType;Ljava/util/List;Ljava/lang/String;ZILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/StartAiRecommendationRequest;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getIncludeRemakeOriginals ()Z
+	public final fun getInputItems ()Ljava/util/List;
+	public final fun getTargetMediaType ()Lorg/ensodai/avalonmediacard/contract/model/AiTargetMediaType;
+	public final fun getTitle ()Ljava/lang/String;
+	public final fun getUserNote ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/StartAiRecommendationRequest$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/StartAiRecommendationRequest$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/StartAiRecommendationRequest;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/StartAiRecommendationRequest;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/StartAiRecommendationRequest$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class org/ensodai/avalonmediacard/contract/model/TelemetryEvent {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/TelemetryEvent$Companion;
 	public fun <init> (Lorg/ensodai/avalonmediacard/contract/model/ClickstreamEventType;Lorg/ensodai/avalonmediacard/contract/model/ClickstreamTargetType;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/ClickstreamContext;JLorg/ensodai/avalonmediacard/contract/model/ClickstreamPayload;Lkotlin/time/Instant;)V
@@ -3388,6 +4292,41 @@ public final synthetic class org/ensodai/avalonmediacard/contract/model/Telemetr
 }
 
 public final class org/ensodai/avalonmediacard/contract/model/TelemetryEvent$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/TestAiConnectionRequest {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/TestAiConnectionRequest$Companion;
+	public fun <init> (Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+	public final fun component1 ()Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Z
+	public final fun copy (Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Lorg/ensodai/avalonmediacard/contract/model/TestAiConnectionRequest;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/TestAiConnectionRequest;Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/TestAiConnectionRequest;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getApiKey ()Ljava/lang/String;
+	public final fun getFastModel ()Ljava/lang/String;
+	public final fun getProvider ()Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public final fun getVertexLocation ()Ljava/lang/String;
+	public fun hashCode ()I
+	public final fun isAdminScope ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/TestAiConnectionRequest$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/TestAiConnectionRequest$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/TestAiConnectionRequest;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/TestAiConnectionRequest;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/TestAiConnectionRequest$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
@@ -3640,6 +4579,74 @@ public final synthetic class org/ensodai/avalonmediacard/contract/model/TrailerM
 }
 
 public final class org/ensodai/avalonmediacard/contract/model/TrailerMetadata$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/UpdateAdminAiSettingsRequest {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/UpdateAdminAiSettingsRequest$Companion;
+	public fun <init> (Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;Ljava/lang/String;ZLjava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;)V
+	public final fun component1 ()Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Z
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;
+	public final fun copy (Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;Ljava/lang/String;ZLjava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;)Lorg/ensodai/avalonmediacard/contract/model/UpdateAdminAiSettingsRequest;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/UpdateAdminAiSettingsRequest;Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;Ljava/lang/String;ZLjava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/UpdateAdminAiSettingsRequest;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getApiKey ()Ljava/lang/String;
+	public final fun getModels ()Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;
+	public final fun getProvider ()Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public final fun getShareWithUsers ()Z
+	public final fun getVertexLocation ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/UpdateAdminAiSettingsRequest$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/UpdateAdminAiSettingsRequest$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/UpdateAdminAiSettingsRequest;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/UpdateAdminAiSettingsRequest;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/UpdateAdminAiSettingsRequest$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/UpdatePersonalAiSettingsRequest {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/UpdatePersonalAiSettingsRequest$Companion;
+	public fun <init> (Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;)V
+	public final fun component1 ()Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;
+	public final fun copy (Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;)Lorg/ensodai/avalonmediacard/contract/model/UpdatePersonalAiSettingsRequest;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/UpdatePersonalAiSettingsRequest;Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/UpdatePersonalAiSettingsRequest;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getApiKey ()Ljava/lang/String;
+	public final fun getModels ()Lorg/ensodai/avalonmediacard/contract/model/AiModelRoutingDto;
+	public final fun getProvider ()Lorg/ensodai/avalonmediacard/contract/model/AiProviderType;
+	public final fun getVertexLocation ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/UpdatePersonalAiSettingsRequest$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/UpdatePersonalAiSettingsRequest$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/UpdatePersonalAiSettingsRequest;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/UpdatePersonalAiSettingsRequest;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/UpdatePersonalAiSettingsRequest$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
@@ -5852,6 +6859,44 @@ public final class org/ensodai/avalonmediacard/contract/rpc/AdminRpcService$$rpc
 public final class org/ensodai/avalonmediacard/contract/rpc/AdminRpcService$$rpcServiceStub$Companion : kotlinx/rpc/descriptor/RpcServiceDescriptor {
 	public synthetic fun createInstance (JLkotlinx/rpc/RpcClient;)Ljava/lang/Object;
 	public fun createInstance (JLkotlinx/rpc/RpcClient;)Lorg/ensodai/avalonmediacard/contract/rpc/AdminRpcService;
+	public fun getCallable (Ljava/lang/String;)Lkotlinx/rpc/descriptor/RpcCallable;
+	public final fun getCallables ()Ljava/util/Map;
+	public final fun getFqName ()Ljava/lang/String;
+}
+
+public abstract interface class org/ensodai/avalonmediacard/contract/rpc/AiRecommendationsRpcService {
+	public abstract fun deleteSession (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun getAiSettings (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun getInputSourceItems (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun getInputSources (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun getRecommendationSessions (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun searchMediaForInput (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun setSessionCollapsed (Ljava/lang/String;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun startRecommendationRun (Lorg/ensodai/avalonmediacard/contract/model/StartAiRecommendationRequest;)Lkotlinx/coroutines/flow/Flow;
+	public abstract fun testAiConnection (Lorg/ensodai/avalonmediacard/contract/model/TestAiConnectionRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun updateAdminAiSettings (Lorg/ensodai/avalonmediacard/contract/model/UpdateAdminAiSettingsRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun updatePersonalAiSettings (Lorg/ensodai/avalonmediacard/contract/model/UpdatePersonalAiSettingsRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class org/ensodai/avalonmediacard/contract/rpc/AiRecommendationsRpcService$$rpcServiceStub : org/ensodai/avalonmediacard/contract/rpc/AiRecommendationsRpcService {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/rpc/AiRecommendationsRpcService$$rpcServiceStub$Companion;
+	public fun <init> (JLkotlinx/rpc/RpcClient;)V
+	public fun deleteSession (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun getAiSettings (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun getInputSourceItems (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun getInputSources (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun getRecommendationSessions (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun searchMediaForInput (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun setSessionCollapsed (Ljava/lang/String;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun startRecommendationRun (Lorg/ensodai/avalonmediacard/contract/model/StartAiRecommendationRequest;)Lkotlinx/coroutines/flow/Flow;
+	public fun testAiConnection (Lorg/ensodai/avalonmediacard/contract/model/TestAiConnectionRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun updateAdminAiSettings (Lorg/ensodai/avalonmediacard/contract/model/UpdateAdminAiSettingsRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun updatePersonalAiSettings (Lorg/ensodai/avalonmediacard/contract/model/UpdatePersonalAiSettingsRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class org/ensodai/avalonmediacard/contract/rpc/AiRecommendationsRpcService$$rpcServiceStub$Companion : kotlinx/rpc/descriptor/RpcServiceDescriptor {
+	public synthetic fun createInstance (JLkotlinx/rpc/RpcClient;)Ljava/lang/Object;
+	public fun createInstance (JLkotlinx/rpc/RpcClient;)Lorg/ensodai/avalonmediacard/contract/rpc/AiRecommendationsRpcService;
 	public fun getCallable (Ljava/lang/String;)Lkotlinx/rpc/descriptor/RpcCallable;
 	public final fun getCallables ()Ljava/util/Map;
 	public final fun getFqName ()Ljava/lang/String;
@@ -9171,6 +10216,14 @@ public abstract interface class org/ensodai/avalonmediacard/contract/ui/navigati
 
 public final class org/ensodai/avalonmediacard/contract/ui/navigation/Screen$Admin : org/ensodai/avalonmediacard/contract/ui/navigation/Screen {
 	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/ui/navigation/Screen$Admin;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class org/ensodai/avalonmediacard/contract/ui/navigation/Screen$AiRecommendations : org/ensodai/avalonmediacard/contract/ui/navigation/Screen {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/ui/navigation/Screen$AiRecommendations;
 	public fun equals (Ljava/lang/Object;)Z
 	public fun hashCode ()I
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;

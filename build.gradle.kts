@@ -54,6 +54,7 @@ kotlin {
 
     @OptIn(ExperimentalKotlinGradlePluginApi::class)
     compilerOptions {
+        allWarningsAsErrors.set(true)
         freeCompilerArgs.add("-Xreturn-value-checker=full")
     }
 

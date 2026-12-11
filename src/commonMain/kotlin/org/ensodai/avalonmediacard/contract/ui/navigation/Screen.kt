@@ -42,6 +42,9 @@ sealed interface Screen {
     data object WatchRooms : Screen
 
     @Serializable
+    data object AiRecommendations : Screen
+
+    @Serializable
     data class Search(val initialQuery: String = "") : Screen
 
     @Serializable
