@@ -29,4 +29,5 @@ interface AiRecommendationsRpcService {
     suspend fun searchMediaForInput(query: String): List<AiRecommendationInputItemDto>
 
     fun startRecommendationRun(request: StartAiRecommendationRequest): Flow<AiRecommendationProgressEvent>
+    fun attachToSession(sessionId: String): Flow<AiRecommendationProgressEvent>
 }

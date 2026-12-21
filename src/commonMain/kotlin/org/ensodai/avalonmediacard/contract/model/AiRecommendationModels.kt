@@ -111,7 +111,8 @@ data class AiInputSourceDto(
     val id: String,
     val title: String,
     val kind: AiInputSourceKind,
-    val itemCount: Int
+    val itemCount: Int,
+    val previewPosterPaths: List<String>
 )
 
 @Serializable
