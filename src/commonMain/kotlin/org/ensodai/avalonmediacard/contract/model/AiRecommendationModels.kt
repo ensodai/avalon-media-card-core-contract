@@ -236,6 +236,22 @@ sealed interface AiRecommendationFailure {
 }
 
 @Serializable
+data class AiCandidatePreviewDto(
+    val tmdbId: Int,
+    val mediaType: EntityType,
+    val title: String,
+    val releaseYear: Int,
+    val posterPath: String?
+)
+
+@Serializable
+data class AiCandidateVerdictDto(
+    val tmdbId: Int,
+    val passed: Boolean,
+    val reason: String
+)
+
+@Serializable
 sealed interface AiRecommendationProgressEvent {
     val sessionId: String
 
@@ -264,6 +280,18 @@ sealed interface AiRecommendationProgressEvent {
         override val sessionId: String,
         val rejectedCount: Int,
         val passedCount: Int
+    ) : AiRecommendationProgressEvent
+
+    @Serializable
+    data class CandidatePoolDiscovered(
+        override val sessionId: String,
+        val candidates: List<AiCandidatePreviewDto>
+    ) : AiRecommendationProgressEvent
+
+    @Serializable
+    data class CriticVerdictsDiscovered(
+        override val sessionId: String,
+        val verdicts: List<AiCandidateVerdictDto>
     ) : AiRecommendationProgressEvent
 
     @Serializable
