@@ -6,13 +6,15 @@ import kotlin.uuid.Uuid
 data class CustomListStatus(
     val id: String,
     val name: String,
-    val isAdded: Boolean
+    val isAdded: Boolean,
+    val iconName: String? = null
 )
 
 data class CustomListInfo(
     val id: Uuid,
     val name: String,
-    val itemCount: Int = 0
+    val itemCount: Int = 0,
+    val iconName: String? = null
 )
 
 interface UserCustomListProvider {
@@ -21,4 +23,5 @@ interface UserCustomListProvider {
     suspend fun getCustomListsWithStatus(userId: Uuid, mediaKey: MediaKey): List<CustomListStatus>
     suspend fun toggleList(userId: Uuid, listId: String, mediaKey: MediaKey)
     suspend fun createList(userId: Uuid, listName: String, mediaKey: MediaKey)
+    suspend fun updateList(userId: Uuid, listId: Uuid, name: String, iconName: String?): Boolean = false
 }

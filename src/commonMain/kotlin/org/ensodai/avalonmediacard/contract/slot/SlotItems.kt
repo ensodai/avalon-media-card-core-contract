@@ -14,7 +14,8 @@ data class CustomListItem(
     val id: String,
     val name: String,
     val isAdded: Boolean,
-    val toggleAction: Action
+    val toggleAction: Action,
+    val iconName: String? = null
 )
 
 @Serializable

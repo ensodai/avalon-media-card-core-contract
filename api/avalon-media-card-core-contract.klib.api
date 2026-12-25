@@ -872,6 +872,7 @@ abstract interface org.ensodai.avalonmediacard.contract.plugins/UserCustomListPr
     abstract suspend fun createList(kotlin.uuid/Uuid, kotlin/String, org.ensodai.avalonmediacard.contract.model/MediaKey) // org.ensodai.avalonmediacard.contract.plugins/UserCustomListProvider.createList|createList(kotlin.uuid.Uuid;kotlin.String;org.ensodai.avalonmediacard.contract.model.MediaKey){}[0]
     abstract suspend fun getCustomListsWithStatus(kotlin.uuid/Uuid, org.ensodai.avalonmediacard.contract.model/MediaKey): kotlin.collections/List<org.ensodai.avalonmediacard.contract.plugins/CustomListStatus> // org.ensodai.avalonmediacard.contract.plugins/UserCustomListProvider.getCustomListsWithStatus|getCustomListsWithStatus(kotlin.uuid.Uuid;org.ensodai.avalonmediacard.contract.model.MediaKey){}[0]
     abstract suspend fun toggleList(kotlin.uuid/Uuid, kotlin/String, org.ensodai.avalonmediacard.contract.model/MediaKey) // org.ensodai.avalonmediacard.contract.plugins/UserCustomListProvider.toggleList|toggleList(kotlin.uuid.Uuid;kotlin.String;org.ensodai.avalonmediacard.contract.model.MediaKey){}[0]
+    open suspend fun updateList(kotlin.uuid/Uuid, kotlin.uuid/Uuid, kotlin/String, kotlin/String?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.plugins/UserCustomListProvider.updateList|updateList(kotlin.uuid.Uuid;kotlin.uuid.Uuid;kotlin.String;kotlin.String?){}[0]
 }
 
 abstract interface org.ensodai.avalonmediacard.contract.plugins/UserEpisodeNotificationProvider { // org.ensodai.avalonmediacard.contract.plugins/UserEpisodeNotificationProvider|null[0]
@@ -1020,6 +1021,7 @@ abstract interface org.ensodai.avalonmediacard.contract.rpc/AdminRpcService { //
 }
 
 abstract interface org.ensodai.avalonmediacard.contract.rpc/AiRecommendationsRpcService { // org.ensodai.avalonmediacard.contract.rpc/AiRecommendationsRpcService|null[0]
+    abstract fun attachToSession(kotlin/String): kotlinx.coroutines.flow/Flow<org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent> // org.ensodai.avalonmediacard.contract.rpc/AiRecommendationsRpcService.attachToSession|attachToSession(kotlin.String){}[0]
     abstract fun startRecommendationRun(org.ensodai.avalonmediacard.contract.model/StartAiRecommendationRequest): kotlinx.coroutines.flow/Flow<org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent> // org.ensodai.avalonmediacard.contract.rpc/AiRecommendationsRpcService.startRecommendationRun|startRecommendationRun(org.ensodai.avalonmediacard.contract.model.StartAiRecommendationRequest){}[0]
     abstract suspend fun deleteSession(kotlin/String): kotlin/Boolean // org.ensodai.avalonmediacard.contract.rpc/AiRecommendationsRpcService.deleteSession|deleteSession(kotlin.String){}[0]
     abstract suspend fun getAiSettings(): org.ensodai.avalonmediacard.contract.model/AiSettingsStateDto // org.ensodai.avalonmediacard.contract.rpc/AiRecommendationsRpcService.getAiSettings|getAiSettings(){}[0]
@@ -1035,6 +1037,7 @@ abstract interface org.ensodai.avalonmediacard.contract.rpc/AiRecommendationsRpc
     final class $rpcServiceStub : org.ensodai.avalonmediacard.contract.rpc/AiRecommendationsRpcService { // org.ensodai.avalonmediacard.contract.rpc/AiRecommendationsRpcService.$rpcServiceStub|null[0]
         constructor <init>(kotlin/Long, kotlinx.rpc/RpcClient) // org.ensodai.avalonmediacard.contract.rpc/AiRecommendationsRpcService.$rpcServiceStub.<init>|<init>(kotlin.Long;kotlinx.rpc.RpcClient){}[0]
 
+        final fun attachToSession(kotlin/String): kotlinx.coroutines.flow/Flow<org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent> // org.ensodai.avalonmediacard.contract.rpc/AiRecommendationsRpcService.$rpcServiceStub.attachToSession|attachToSession(kotlin.String){}[0]
         final fun startRecommendationRun(org.ensodai.avalonmediacard.contract.model/StartAiRecommendationRequest): kotlinx.coroutines.flow/Flow<org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent> // org.ensodai.avalonmediacard.contract.rpc/AiRecommendationsRpcService.$rpcServiceStub.startRecommendationRun|startRecommendationRun(org.ensodai.avalonmediacard.contract.model.StartAiRecommendationRequest){}[0]
         final suspend fun deleteSession(kotlin/String): kotlin/Boolean // org.ensodai.avalonmediacard.contract.rpc/AiRecommendationsRpcService.$rpcServiceStub.deleteSession|deleteSession(kotlin.String){}[0]
         final suspend fun getAiSettings(): org.ensodai.avalonmediacard.contract.model/AiSettingsStateDto // org.ensodai.avalonmediacard.contract.rpc/AiRecommendationsRpcService.$rpcServiceStub.getAiSettings|getAiSettings(){}[0]
@@ -1721,6 +1724,37 @@ sealed interface org.ensodai.avalonmediacard.contract.model/AiRecommendationProg
     abstract val sessionId // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.sessionId|{}sessionId[0]
         abstract fun <get-sessionId>(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.sessionId.<get-sessionId>|<get-sessionId>(){}[0]
 
+    final class CandidatePoolDiscovered : org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent { // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered|null[0]
+        constructor <init>(kotlin/String, kotlin.collections/List<org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto>) // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.<init>|<init>(kotlin.String;kotlin.collections.List<org.ensodai.avalonmediacard.contract.model.AiCandidatePreviewDto>){}[0]
+
+        final val candidates // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.candidates|{}candidates[0]
+            final fun <get-candidates>(): kotlin.collections/List<org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto> // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.candidates.<get-candidates>|<get-candidates>(){}[0]
+        final val sessionId // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.sessionId|{}sessionId[0]
+            final fun <get-sessionId>(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.sessionId.<get-sessionId>|<get-sessionId>(){}[0]
+
+        final fun component1(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.component1|component1(){}[0]
+        final fun component2(): kotlin.collections/List<org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto> // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.component2|component2(){}[0]
+        final fun copy(kotlin/String = ..., kotlin.collections/List<org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto> = ...): org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.copy|copy(kotlin.String;kotlin.collections.List<org.ensodai.avalonmediacard.contract.model.AiCandidatePreviewDto>){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.toString|toString(){}[0]
+
+        final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered> { // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.$serializer|null[0]
+            final val descriptor // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.$serializer.descriptor|{}descriptor[0]
+                final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+            final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.$serializer.childSerializers|childSerializers(){}[0]
+            final fun deserialize(kotlinx.serialization.encoding/Decoder): org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+            final fun serialize(kotlinx.serialization.encoding/Encoder, org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered) // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;org.ensodai.avalonmediacard.contract.model.AiRecommendationProgressEvent.CandidatePoolDiscovered){}[0]
+        }
+
+        final object Companion { // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.Companion|null[0]
+            final val $childSerializers // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.Companion.$childSerializers|{}$childSerializers[0]
+
+            final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered> // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CandidatePoolDiscovered.Companion.serializer|serializer(){}[0]
+        }
+    }
+
     final class Completed : org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent { // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.Completed|null[0]
         constructor <init>(kotlin/String, org.ensodai.avalonmediacard.contract.model/AiRecommendationSessionDto) // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.Completed.<init>|<init>(kotlin.String;org.ensodai.avalonmediacard.contract.model.AiRecommendationSessionDto){}[0]
 
@@ -1779,6 +1813,37 @@ sealed interface org.ensodai.avalonmediacard.contract.model/AiRecommendationProg
 
         final object Companion { // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticSummary.Companion|null[0]
             final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticSummary> // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticSummary.Companion.serializer|serializer(){}[0]
+        }
+    }
+
+    final class CriticVerdictsDiscovered : org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent { // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered|null[0]
+        constructor <init>(kotlin/String, kotlin.collections/List<org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto>) // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.<init>|<init>(kotlin.String;kotlin.collections.List<org.ensodai.avalonmediacard.contract.model.AiCandidateVerdictDto>){}[0]
+
+        final val sessionId // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.sessionId|{}sessionId[0]
+            final fun <get-sessionId>(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.sessionId.<get-sessionId>|<get-sessionId>(){}[0]
+        final val verdicts // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.verdicts|{}verdicts[0]
+            final fun <get-verdicts>(): kotlin.collections/List<org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto> // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.verdicts.<get-verdicts>|<get-verdicts>(){}[0]
+
+        final fun component1(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.component1|component1(){}[0]
+        final fun component2(): kotlin.collections/List<org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto> // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.component2|component2(){}[0]
+        final fun copy(kotlin/String = ..., kotlin.collections/List<org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto> = ...): org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.copy|copy(kotlin.String;kotlin.collections.List<org.ensodai.avalonmediacard.contract.model.AiCandidateVerdictDto>){}[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.toString|toString(){}[0]
+
+        final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered> { // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.$serializer|null[0]
+            final val descriptor // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.$serializer.descriptor|{}descriptor[0]
+                final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+            final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.$serializer.childSerializers|childSerializers(){}[0]
+            final fun deserialize(kotlinx.serialization.encoding/Decoder): org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+            final fun serialize(kotlinx.serialization.encoding/Encoder, org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered) // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;org.ensodai.avalonmediacard.contract.model.AiRecommendationProgressEvent.CriticVerdictsDiscovered){}[0]
+        }
+
+        final object Companion { // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.Companion|null[0]
+            final val $childSerializers // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.Companion.$childSerializers|{}$childSerializers[0]
+
+            final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered> // org.ensodai.avalonmediacard.contract.model/AiRecommendationProgressEvent.CriticVerdictsDiscovered.Companion.serializer|serializer(){}[0]
         }
     }
 
@@ -5656,8 +5721,80 @@ final class org.ensodai.avalonmediacard.contract.model/AffinityVector { // org.e
     }
 }
 
+final class org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto { // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto|null[0]
+    constructor <init>(kotlin/Int, org.ensodai.avalonmediacard.contract.model/EntityType, kotlin/String, kotlin/Int, kotlin/String?) // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.<init>|<init>(kotlin.Int;org.ensodai.avalonmediacard.contract.model.EntityType;kotlin.String;kotlin.Int;kotlin.String?){}[0]
+
+    final val mediaType // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.mediaType|{}mediaType[0]
+        final fun <get-mediaType>(): org.ensodai.avalonmediacard.contract.model/EntityType // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.mediaType.<get-mediaType>|<get-mediaType>(){}[0]
+    final val posterPath // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.posterPath|{}posterPath[0]
+        final fun <get-posterPath>(): kotlin/String? // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.posterPath.<get-posterPath>|<get-posterPath>(){}[0]
+    final val releaseYear // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.releaseYear|{}releaseYear[0]
+        final fun <get-releaseYear>(): kotlin/Int // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.releaseYear.<get-releaseYear>|<get-releaseYear>(){}[0]
+    final val title // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.title|{}title[0]
+        final fun <get-title>(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.title.<get-title>|<get-title>(){}[0]
+    final val tmdbId // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.tmdbId|{}tmdbId[0]
+        final fun <get-tmdbId>(): kotlin/Int // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.tmdbId.<get-tmdbId>|<get-tmdbId>(){}[0]
+
+    final fun component1(): kotlin/Int // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.component1|component1(){}[0]
+    final fun component2(): org.ensodai.avalonmediacard.contract.model/EntityType // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.component2|component2(){}[0]
+    final fun component3(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.component3|component3(){}[0]
+    final fun component4(): kotlin/Int // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.component4|component4(){}[0]
+    final fun component5(): kotlin/String? // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.component5|component5(){}[0]
+    final fun copy(kotlin/Int = ..., org.ensodai.avalonmediacard.contract.model/EntityType = ..., kotlin/String = ..., kotlin/Int = ..., kotlin/String? = ...): org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.copy|copy(kotlin.Int;org.ensodai.avalonmediacard.contract.model.EntityType;kotlin.String;kotlin.Int;kotlin.String?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto> { // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.$serializer|null[0]
+        final val descriptor // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto) // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;org.ensodai.avalonmediacard.contract.model.AiCandidatePreviewDto){}[0]
+    }
+
+    final object Companion { // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.Companion|null[0]
+        final val $childSerializers // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.Companion.$childSerializers|{}$childSerializers[0]
+
+        final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto> // org.ensodai.avalonmediacard.contract.model/AiCandidatePreviewDto.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto { // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto|null[0]
+    constructor <init>(kotlin/Int, kotlin/Boolean, kotlin/String) // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.<init>|<init>(kotlin.Int;kotlin.Boolean;kotlin.String){}[0]
+
+    final val passed // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.passed|{}passed[0]
+        final fun <get-passed>(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.passed.<get-passed>|<get-passed>(){}[0]
+    final val reason // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.reason|{}reason[0]
+        final fun <get-reason>(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.reason.<get-reason>|<get-reason>(){}[0]
+    final val tmdbId // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.tmdbId|{}tmdbId[0]
+        final fun <get-tmdbId>(): kotlin/Int // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.tmdbId.<get-tmdbId>|<get-tmdbId>(){}[0]
+
+    final fun component1(): kotlin/Int // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.component1|component1(){}[0]
+    final fun component2(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.component2|component2(){}[0]
+    final fun component3(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.component3|component3(){}[0]
+    final fun copy(kotlin/Int = ..., kotlin/Boolean = ..., kotlin/String = ...): org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.copy|copy(kotlin.Int;kotlin.Boolean;kotlin.String){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto> { // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.$serializer|null[0]
+        final val descriptor // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto) // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;org.ensodai.avalonmediacard.contract.model.AiCandidateVerdictDto){}[0]
+    }
+
+    final object Companion { // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto> // org.ensodai.avalonmediacard.contract.model/AiCandidateVerdictDto.Companion.serializer|serializer(){}[0]
+    }
+}
+
 final class org.ensodai.avalonmediacard.contract.model/AiInputSourceDto { // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto|null[0]
-    constructor <init>(kotlin/String, kotlin/String, org.ensodai.avalonmediacard.contract.model/AiInputSourceKind, kotlin/Int) // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.<init>|<init>(kotlin.String;kotlin.String;org.ensodai.avalonmediacard.contract.model.AiInputSourceKind;kotlin.Int){}[0]
+    constructor <init>(kotlin/String, kotlin/String, org.ensodai.avalonmediacard.contract.model/AiInputSourceKind, kotlin/Int, kotlin.collections/List<kotlin/String>) // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.<init>|<init>(kotlin.String;kotlin.String;org.ensodai.avalonmediacard.contract.model.AiInputSourceKind;kotlin.Int;kotlin.collections.List<kotlin.String>){}[0]
 
     final val id // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.id|{}id[0]
         final fun <get-id>(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.id.<get-id>|<get-id>(){}[0]
@@ -5665,6 +5802,8 @@ final class org.ensodai.avalonmediacard.contract.model/AiInputSourceDto { // org
         final fun <get-itemCount>(): kotlin/Int // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.itemCount.<get-itemCount>|<get-itemCount>(){}[0]
     final val kind // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.kind|{}kind[0]
         final fun <get-kind>(): org.ensodai.avalonmediacard.contract.model/AiInputSourceKind // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.kind.<get-kind>|<get-kind>(){}[0]
+    final val previewPosterPaths // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.previewPosterPaths|{}previewPosterPaths[0]
+        final fun <get-previewPosterPaths>(): kotlin.collections/List<kotlin/String> // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.previewPosterPaths.<get-previewPosterPaths>|<get-previewPosterPaths>(){}[0]
     final val title // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.title|{}title[0]
         final fun <get-title>(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.title.<get-title>|<get-title>(){}[0]
 
@@ -5672,7 +5811,8 @@ final class org.ensodai.avalonmediacard.contract.model/AiInputSourceDto { // org
     final fun component2(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.component2|component2(){}[0]
     final fun component3(): org.ensodai.avalonmediacard.contract.model/AiInputSourceKind // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.component3|component3(){}[0]
     final fun component4(): kotlin/Int // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.component4|component4(){}[0]
-    final fun copy(kotlin/String = ..., kotlin/String = ..., org.ensodai.avalonmediacard.contract.model/AiInputSourceKind = ..., kotlin/Int = ...): org.ensodai.avalonmediacard.contract.model/AiInputSourceDto // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.copy|copy(kotlin.String;kotlin.String;org.ensodai.avalonmediacard.contract.model.AiInputSourceKind;kotlin.Int){}[0]
+    final fun component5(): kotlin.collections/List<kotlin/String> // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.component5|component5(){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., org.ensodai.avalonmediacard.contract.model/AiInputSourceKind = ..., kotlin/Int = ..., kotlin.collections/List<kotlin/String> = ...): org.ensodai.avalonmediacard.contract.model/AiInputSourceDto // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.copy|copy(kotlin.String;kotlin.String;org.ensodai.avalonmediacard.contract.model.AiInputSourceKind;kotlin.Int;kotlin.collections.List<kotlin.String>){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.model/AiInputSourceDto.toString|toString(){}[0]
@@ -8318,8 +8458,10 @@ final class org.ensodai.avalonmediacard.contract.plugins/AudioTrack { // org.ens
 }
 
 final class org.ensodai.avalonmediacard.contract.plugins/CustomListInfo { // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo|null[0]
-    constructor <init>(kotlin.uuid/Uuid, kotlin/String, kotlin/Int = ...) // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.<init>|<init>(kotlin.uuid.Uuid;kotlin.String;kotlin.Int){}[0]
+    constructor <init>(kotlin.uuid/Uuid, kotlin/String, kotlin/Int = ..., kotlin/String? = ...) // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.<init>|<init>(kotlin.uuid.Uuid;kotlin.String;kotlin.Int;kotlin.String?){}[0]
 
+    final val iconName // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.iconName|{}iconName[0]
+        final fun <get-iconName>(): kotlin/String? // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.iconName.<get-iconName>|<get-iconName>(){}[0]
     final val id // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.id|{}id[0]
         final fun <get-id>(): kotlin.uuid/Uuid // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.id.<get-id>|<get-id>(){}[0]
     final val itemCount // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.itemCount|{}itemCount[0]
@@ -8330,15 +8472,18 @@ final class org.ensodai.avalonmediacard.contract.plugins/CustomListInfo { // org
     final fun component1(): kotlin.uuid/Uuid // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.component1|component1(){}[0]
     final fun component2(): kotlin/String // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.component2|component2(){}[0]
     final fun component3(): kotlin/Int // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.component3|component3(){}[0]
-    final fun copy(kotlin.uuid/Uuid = ..., kotlin/String = ..., kotlin/Int = ...): org.ensodai.avalonmediacard.contract.plugins/CustomListInfo // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.copy|copy(kotlin.uuid.Uuid;kotlin.String;kotlin.Int){}[0]
+    final fun component4(): kotlin/String? // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.component4|component4(){}[0]
+    final fun copy(kotlin.uuid/Uuid = ..., kotlin/String = ..., kotlin/Int = ..., kotlin/String? = ...): org.ensodai.avalonmediacard.contract.plugins/CustomListInfo // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.copy|copy(kotlin.uuid.Uuid;kotlin.String;kotlin.Int;kotlin.String?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.plugins/CustomListInfo.toString|toString(){}[0]
 }
 
 final class org.ensodai.avalonmediacard.contract.plugins/CustomListStatus { // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus|null[0]
-    constructor <init>(kotlin/String, kotlin/String, kotlin/Boolean) // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.<init>|<init>(kotlin.String;kotlin.String;kotlin.Boolean){}[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/Boolean, kotlin/String? = ...) // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.<init>|<init>(kotlin.String;kotlin.String;kotlin.Boolean;kotlin.String?){}[0]
 
+    final val iconName // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.iconName|{}iconName[0]
+        final fun <get-iconName>(): kotlin/String? // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.iconName.<get-iconName>|<get-iconName>(){}[0]
     final val id // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.id|{}id[0]
         final fun <get-id>(): kotlin/String // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.id.<get-id>|<get-id>(){}[0]
     final val isAdded // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.isAdded|{}isAdded[0]
@@ -8349,7 +8494,8 @@ final class org.ensodai.avalonmediacard.contract.plugins/CustomListStatus { // o
     final fun component1(): kotlin/String // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.component1|component1(){}[0]
     final fun component2(): kotlin/String // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.component2|component2(){}[0]
     final fun component3(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.component3|component3(){}[0]
-    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/Boolean = ...): org.ensodai.avalonmediacard.contract.plugins/CustomListStatus // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.copy|copy(kotlin.String;kotlin.String;kotlin.Boolean){}[0]
+    final fun component4(): kotlin/String? // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.component4|component4(){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/Boolean = ..., kotlin/String? = ...): org.ensodai.avalonmediacard.contract.plugins/CustomListStatus // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.copy|copy(kotlin.String;kotlin.String;kotlin.Boolean;kotlin.String?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.plugins/CustomListStatus.toString|toString(){}[0]
@@ -9371,8 +9517,10 @@ final class org.ensodai.avalonmediacard.contract.slot/CreateCustomListCommand : 
 }
 
 final class org.ensodai.avalonmediacard.contract.slot/CustomListItem { // org.ensodai.avalonmediacard.contract.slot/CustomListItem|null[0]
-    constructor <init>(kotlin/String, kotlin/String, kotlin/Boolean, org.ensodai.avalonmediacard.contract.slot/Action) // org.ensodai.avalonmediacard.contract.slot/CustomListItem.<init>|<init>(kotlin.String;kotlin.String;kotlin.Boolean;org.ensodai.avalonmediacard.contract.slot.Action){}[0]
+    constructor <init>(kotlin/String, kotlin/String, kotlin/Boolean, org.ensodai.avalonmediacard.contract.slot/Action, kotlin/String? = ...) // org.ensodai.avalonmediacard.contract.slot/CustomListItem.<init>|<init>(kotlin.String;kotlin.String;kotlin.Boolean;org.ensodai.avalonmediacard.contract.slot.Action;kotlin.String?){}[0]
 
+    final val iconName // org.ensodai.avalonmediacard.contract.slot/CustomListItem.iconName|{}iconName[0]
+        final fun <get-iconName>(): kotlin/String? // org.ensodai.avalonmediacard.contract.slot/CustomListItem.iconName.<get-iconName>|<get-iconName>(){}[0]
     final val id // org.ensodai.avalonmediacard.contract.slot/CustomListItem.id|{}id[0]
         final fun <get-id>(): kotlin/String // org.ensodai.avalonmediacard.contract.slot/CustomListItem.id.<get-id>|<get-id>(){}[0]
     final val isAdded // org.ensodai.avalonmediacard.contract.slot/CustomListItem.isAdded|{}isAdded[0]
@@ -9386,7 +9534,8 @@ final class org.ensodai.avalonmediacard.contract.slot/CustomListItem { // org.en
     final fun component2(): kotlin/String // org.ensodai.avalonmediacard.contract.slot/CustomListItem.component2|component2(){}[0]
     final fun component3(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.slot/CustomListItem.component3|component3(){}[0]
     final fun component4(): org.ensodai.avalonmediacard.contract.slot/Action // org.ensodai.avalonmediacard.contract.slot/CustomListItem.component4|component4(){}[0]
-    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/Boolean = ..., org.ensodai.avalonmediacard.contract.slot/Action = ...): org.ensodai.avalonmediacard.contract.slot/CustomListItem // org.ensodai.avalonmediacard.contract.slot/CustomListItem.copy|copy(kotlin.String;kotlin.String;kotlin.Boolean;org.ensodai.avalonmediacard.contract.slot.Action){}[0]
+    final fun component5(): kotlin/String? // org.ensodai.avalonmediacard.contract.slot/CustomListItem.component5|component5(){}[0]
+    final fun copy(kotlin/String = ..., kotlin/String = ..., kotlin/Boolean = ..., org.ensodai.avalonmediacard.contract.slot/Action = ..., kotlin/String? = ...): org.ensodai.avalonmediacard.contract.slot/CustomListItem // org.ensodai.avalonmediacard.contract.slot/CustomListItem.copy|copy(kotlin.String;kotlin.String;kotlin.Boolean;org.ensodai.avalonmediacard.contract.slot.Action;kotlin.String?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.slot/CustomListItem.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.slot/CustomListItem.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.slot/CustomListItem.toString|toString(){}[0]
@@ -10366,6 +10515,38 @@ final class org.ensodai.avalonmediacard.contract.slot/TorrentFileItem { // org.e
         final val $childSerializers // org.ensodai.avalonmediacard.contract.slot/TorrentFileItem.Companion.$childSerializers|{}$childSerializers[0]
 
         final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.slot/TorrentFileItem> // org.ensodai.avalonmediacard.contract.slot/TorrentFileItem.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand : org.ensodai.avalonmediacard.contract.slot/ServerAction { // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand|null[0]
+    constructor <init>(kotlin.uuid/Uuid, kotlin/String, kotlin/String? = ...) // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.<init>|<init>(kotlin.uuid.Uuid;kotlin.String;kotlin.String?){}[0]
+
+    final val iconName // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.iconName|{}iconName[0]
+        final fun <get-iconName>(): kotlin/String? // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.iconName.<get-iconName>|<get-iconName>(){}[0]
+    final val listId // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.listId|{}listId[0]
+        final fun <get-listId>(): kotlin.uuid/Uuid // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.listId.<get-listId>|<get-listId>(){}[0]
+    final val name // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.name|{}name[0]
+        final fun <get-name>(): kotlin/String // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.name.<get-name>|<get-name>(){}[0]
+
+    final fun component1(): kotlin.uuid/Uuid // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.component1|component1(){}[0]
+    final fun component2(): kotlin/String // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.component2|component2(){}[0]
+    final fun component3(): kotlin/String? // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.component3|component3(){}[0]
+    final fun copy(kotlin.uuid/Uuid = ..., kotlin/String = ..., kotlin/String? = ...): org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.copy|copy(kotlin.uuid.Uuid;kotlin.String;kotlin.String?){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand> { // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.$serializer|null[0]
+        final val descriptor // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand) // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;org.ensodai.avalonmediacard.contract.slot.UpdateCustomListCommand){}[0]
+    }
+
+    final object Companion { // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand> // org.ensodai.avalonmediacard.contract.slot/UpdateCustomListCommand.Companion.serializer|serializer(){}[0]
     }
 }
 

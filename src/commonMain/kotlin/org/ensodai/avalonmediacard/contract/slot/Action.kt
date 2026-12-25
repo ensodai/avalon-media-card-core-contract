@@ -170,6 +170,13 @@ data class CreateCustomListCommand(
 }
 
 @Serializable
+data class UpdateCustomListCommand(
+    val listId: Uuid,
+    val name: String,
+    val iconName: String? = null
+) : ServerAction
+
+@Serializable
 data class MarkSeasonWatchedCommand(
     val key: MediaKey,
     val seasonNumber: Int,

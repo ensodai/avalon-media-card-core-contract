@@ -1316,6 +1316,72 @@ public final class org/ensodai/avalonmediacard/contract/model/AffinityVector$Com
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
+public final class org/ensodai/avalonmediacard/contract/model/AiCandidatePreviewDto {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiCandidatePreviewDto$Companion;
+	public fun <init> (ILorg/ensodai/avalonmediacard/contract/model/EntityType;Ljava/lang/String;ILjava/lang/String;)V
+	public final fun component1 ()I
+	public final fun component2 ()Lorg/ensodai/avalonmediacard/contract/model/EntityType;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()I
+	public final fun component5 ()Ljava/lang/String;
+	public final fun copy (ILorg/ensodai/avalonmediacard/contract/model/EntityType;Ljava/lang/String;ILjava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiCandidatePreviewDto;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiCandidatePreviewDto;ILorg/ensodai/avalonmediacard/contract/model/EntityType;Ljava/lang/String;ILjava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiCandidatePreviewDto;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getMediaType ()Lorg/ensodai/avalonmediacard/contract/model/EntityType;
+	public final fun getPosterPath ()Ljava/lang/String;
+	public final fun getReleaseYear ()I
+	public final fun getTitle ()Ljava/lang/String;
+	public final fun getTmdbId ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiCandidatePreviewDto$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiCandidatePreviewDto$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiCandidatePreviewDto;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiCandidatePreviewDto;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiCandidatePreviewDto$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiCandidateVerdictDto {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiCandidateVerdictDto$Companion;
+	public fun <init> (IZLjava/lang/String;)V
+	public final fun component1 ()I
+	public final fun component2 ()Z
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (IZLjava/lang/String;)Lorg/ensodai/avalonmediacard/contract/model/AiCandidateVerdictDto;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiCandidateVerdictDto;IZLjava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiCandidateVerdictDto;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getPassed ()Z
+	public final fun getReason ()Ljava/lang/String;
+	public final fun getTmdbId ()I
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiCandidateVerdictDto$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiCandidateVerdictDto$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiCandidateVerdictDto;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiCandidateVerdictDto;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiCandidateVerdictDto$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public abstract interface class org/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiConnectionTestResultDto$Companion;
 }
@@ -1419,17 +1485,19 @@ public final class org/ensodai/avalonmediacard/contract/model/AiConnectionTestRe
 
 public final class org/ensodai/avalonmediacard/contract/model/AiInputSourceDto {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceDto$Companion;
-	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;I)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;ILjava/util/List;)V
 	public final fun component1 ()Ljava/lang/String;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;
 	public final fun component4 ()I
-	public final fun copy (Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;I)Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceDto;
-	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceDto;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;IILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceDto;
+	public final fun component5 ()Ljava/util/List;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;ILjava/util/List;)Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceDto;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceDto;Ljava/lang/String;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;ILjava/util/List;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceDto;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getId ()Ljava/lang/String;
 	public final fun getItemCount ()I
 	public final fun getKind ()Lorg/ensodai/avalonmediacard/contract/model/AiInputSourceKind;
+	public final fun getPreviewPosterPaths ()Ljava/util/List;
 	public final fun getTitle ()Ljava/lang/String;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
@@ -1839,6 +1907,35 @@ public abstract interface class org/ensodai/avalonmediacard/contract/model/AiRec
 	public abstract fun getSessionId ()Ljava/lang/String;
 }
 
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CandidatePoolDiscovered : org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CandidatePoolDiscovered$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/util/List;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/util/List;
+	public final fun copy (Ljava/lang/String;Ljava/util/List;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CandidatePoolDiscovered;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CandidatePoolDiscovered;Ljava/lang/String;Ljava/util/List;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CandidatePoolDiscovered;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCandidates ()Ljava/util/List;
+	public fun getSessionId ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CandidatePoolDiscovered$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CandidatePoolDiscovered$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CandidatePoolDiscovered;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CandidatePoolDiscovered;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CandidatePoolDiscovered$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
@@ -1900,6 +1997,35 @@ public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecomm
 }
 
 public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticSummary$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticVerdictsDiscovered : org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticVerdictsDiscovered$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/util/List;)V
+	public final fun component1 ()Ljava/lang/String;
+	public final fun component2 ()Ljava/util/List;
+	public final fun copy (Ljava/lang/String;Ljava/util/List;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticVerdictsDiscovered;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticVerdictsDiscovered;Ljava/lang/String;Ljava/util/List;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticVerdictsDiscovered;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getSessionId ()Ljava/lang/String;
+	public final fun getVerdicts ()Ljava/util/List;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticVerdictsDiscovered$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticVerdictsDiscovered$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticVerdictsDiscovered;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticVerdictsDiscovered;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/model/AiRecommendationProgressEvent$CriticVerdictsDiscovered$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
@@ -5905,14 +6031,16 @@ public final class org/ensodai/avalonmediacard/contract/plugins/AvalonPlugin$Def
 }
 
 public final class org/ensodai/avalonmediacard/contract/plugins/CustomListInfo {
-	public fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;I)V
-	public synthetic fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;ILjava/lang/String;)V
+	public synthetic fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;ILjava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Lkotlin/uuid/Uuid;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()I
-	public final fun copy (Lkotlin/uuid/Uuid;Ljava/lang/String;I)Lorg/ensodai/avalonmediacard/contract/plugins/CustomListInfo;
-	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/plugins/CustomListInfo;Lkotlin/uuid/Uuid;Ljava/lang/String;IILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/plugins/CustomListInfo;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun copy (Lkotlin/uuid/Uuid;Ljava/lang/String;ILjava/lang/String;)Lorg/ensodai/avalonmediacard/contract/plugins/CustomListInfo;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/plugins/CustomListInfo;Lkotlin/uuid/Uuid;Ljava/lang/String;ILjava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/plugins/CustomListInfo;
 	public fun equals (Ljava/lang/Object;)Z
+	public final fun getIconName ()Ljava/lang/String;
 	public final fun getId ()Lkotlin/uuid/Uuid;
 	public final fun getItemCount ()I
 	public final fun getName ()Ljava/lang/String;
@@ -5921,13 +6049,16 @@ public final class org/ensodai/avalonmediacard/contract/plugins/CustomListInfo {
 }
 
 public final class org/ensodai/avalonmediacard/contract/plugins/CustomListStatus {
-	public fun <init> (Ljava/lang/String;Ljava/lang/String;Z)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Z
-	public final fun copy (Ljava/lang/String;Ljava/lang/String;Z)Lorg/ensodai/avalonmediacard/contract/plugins/CustomListStatus;
-	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/plugins/CustomListStatus;Ljava/lang/String;Ljava/lang/String;ZILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/plugins/CustomListStatus;
+	public final fun component4 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;)Lorg/ensodai/avalonmediacard/contract/plugins/CustomListStatus;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/plugins/CustomListStatus;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/plugins/CustomListStatus;
 	public fun equals (Ljava/lang/Object;)Z
+	public final fun getIconName ()Ljava/lang/String;
 	public final fun getId ()Ljava/lang/String;
 	public final fun getName ()Ljava/lang/String;
 	public fun hashCode ()I
@@ -6584,6 +6715,11 @@ public abstract interface class org/ensodai/avalonmediacard/contract/plugins/Use
 	public abstract fun observeListItems (Lkotlin/uuid/Uuid;)Lkotlinx/coroutines/flow/Flow;
 	public abstract fun observeUserLists (Lkotlin/uuid/Uuid;)Lkotlinx/coroutines/flow/Flow;
 	public abstract fun toggleList (Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/MediaKey;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun updateList (Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+}
+
+public final class org/ensodai/avalonmediacard/contract/plugins/UserCustomListProvider$DefaultImpls {
+	public static fun updateList (Lorg/ensodai/avalonmediacard/contract/plugins/UserCustomListProvider;Lkotlin/uuid/Uuid;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 }
 
 public abstract interface class org/ensodai/avalonmediacard/contract/plugins/UserEpisodeNotificationProvider {
@@ -6865,6 +7001,7 @@ public final class org/ensodai/avalonmediacard/contract/rpc/AdminRpcService$$rpc
 }
 
 public abstract interface class org/ensodai/avalonmediacard/contract/rpc/AiRecommendationsRpcService {
+	public abstract fun attachToSession (Ljava/lang/String;)Lkotlinx/coroutines/flow/Flow;
 	public abstract fun deleteSession (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun getAiSettings (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun getInputSourceItems (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
@@ -6881,6 +7018,7 @@ public abstract interface class org/ensodai/avalonmediacard/contract/rpc/AiRecom
 public final class org/ensodai/avalonmediacard/contract/rpc/AiRecommendationsRpcService$$rpcServiceStub : org/ensodai/avalonmediacard/contract/rpc/AiRecommendationsRpcService {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/rpc/AiRecommendationsRpcService$$rpcServiceStub$Companion;
 	public fun <init> (JLkotlinx/rpc/RpcClient;)V
+	public fun attachToSession (Ljava/lang/String;)Lkotlinx/coroutines/flow/Flow;
 	public fun deleteSession (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun getAiSettings (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun getInputSourceItems (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
@@ -7868,14 +8006,17 @@ public final class org/ensodai/avalonmediacard/contract/slot/CreateCustomListCom
 
 public final class org/ensodai/avalonmediacard/contract/slot/CustomListItem {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/slot/CustomListItem$Companion;
-	public fun <init> (Ljava/lang/String;Ljava/lang/String;ZLorg/ensodai/avalonmediacard/contract/slot/Action;)V
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;ZLorg/ensodai/avalonmediacard/contract/slot/Action;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Ljava/lang/String;ZLorg/ensodai/avalonmediacard/contract/slot/Action;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
 	public final fun component2 ()Ljava/lang/String;
 	public final fun component3 ()Z
 	public final fun component4 ()Lorg/ensodai/avalonmediacard/contract/slot/Action;
-	public final fun copy (Ljava/lang/String;Ljava/lang/String;ZLorg/ensodai/avalonmediacard/contract/slot/Action;)Lorg/ensodai/avalonmediacard/contract/slot/CustomListItem;
-	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/slot/CustomListItem;Ljava/lang/String;Ljava/lang/String;ZLorg/ensodai/avalonmediacard/contract/slot/Action;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/slot/CustomListItem;
+	public final fun component5 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Ljava/lang/String;ZLorg/ensodai/avalonmediacard/contract/slot/Action;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/slot/CustomListItem;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/slot/CustomListItem;Ljava/lang/String;Ljava/lang/String;ZLorg/ensodai/avalonmediacard/contract/slot/Action;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/slot/CustomListItem;
 	public fun equals (Ljava/lang/Object;)Z
+	public final fun getIconName ()Ljava/lang/String;
 	public final fun getId ()Ljava/lang/String;
 	public final fun getName ()Ljava/lang/String;
 	public final fun getToggleAction ()Lorg/ensodai/avalonmediacard/contract/slot/Action;
@@ -9897,6 +10038,38 @@ public final synthetic class org/ensodai/avalonmediacard/contract/slot/TorrentFi
 }
 
 public final class org/ensodai/avalonmediacard/contract/slot/TorrentFileItem$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/slot/UpdateCustomListCommand : org/ensodai/avalonmediacard/contract/slot/ServerAction {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/slot/UpdateCustomListCommand$Companion;
+	public fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;)V
+	public synthetic fun <init> (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lkotlin/uuid/Uuid;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/slot/UpdateCustomListCommand;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/slot/UpdateCustomListCommand;Lkotlin/uuid/Uuid;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/slot/UpdateCustomListCommand;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getIconName ()Ljava/lang/String;
+	public final fun getListId ()Lkotlin/uuid/Uuid;
+	public final fun getName ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/slot/UpdateCustomListCommand$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/slot/UpdateCustomListCommand$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/slot/UpdateCustomListCommand;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/slot/UpdateCustomListCommand;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/slot/UpdateCustomListCommand$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
