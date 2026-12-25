@@ -9,11 +9,6 @@ pluginManagement {
 }
 
 dependencyResolutionManagement {
-    versionCatalogs {
-        create("libs") {
-            from(files("../avalon-media-card/gradle/libs.versions.toml"))
-        }
-    }
     repositories {
         google()
         mavenCentral()
