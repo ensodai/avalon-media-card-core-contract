@@ -7,10 +7,13 @@ import org.ensodai.avalonmediacard.contract.admin.GlobalIntegrationSettingsDto
 import org.ensodai.avalonmediacard.contract.admin.PluginProxySettingDto
 import org.ensodai.avalonmediacard.contract.admin.ServerSystemInfoDto
 import org.ensodai.avalonmediacard.contract.admin.TestPluginProxyRequest
+import org.ensodai.avalonmediacard.contract.admin.TestTmdbProxyRequest
+import org.ensodai.avalonmediacard.contract.admin.TmdbProxySettingDto
 import org.ensodai.avalonmediacard.contract.admin.UpdateGlobalIntegrationSettingsRequest
 import org.ensodai.avalonmediacard.contract.admin.UpdateJackettSettingsRequest
 import org.ensodai.avalonmediacard.contract.admin.UpdatePluginProxyRequest
 import org.ensodai.avalonmediacard.contract.admin.UpdateProwlarrSettingsRequest
+import org.ensodai.avalonmediacard.contract.admin.UpdateTmdbProxyRequest
 import org.ensodai.avalonmediacard.contract.admin.UpdateTmdbSettingsRequest
 import org.ensodai.avalonmediacard.contract.admin.UpdateTorrServerSettingsRequest
 import org.ensodai.avalonmediacard.contract.admin.UserDto
@@ -42,6 +45,10 @@ interface AdminRpcService {
     suspend fun getPluginProxySettings(): List<PluginProxySettingDto>
     suspend fun updatePluginProxySetting(request: UpdatePluginProxyRequest): AdminActionResponse
     suspend fun testPluginProxy(request: TestPluginProxyRequest): AdminActionResponse
+
+    suspend fun getTmdbProxySetting(): TmdbProxySettingDto
+    suspend fun updateTmdbProxySetting(request: UpdateTmdbProxyRequest): AdminActionResponse
+    suspend fun testTmdbProxy(request: TestTmdbProxyRequest): AdminActionResponse
 
     suspend fun getSystemInfo(): ServerSystemInfoDto
     suspend fun clearDiscoverCache(): AdminActionResponse

@@ -961,6 +961,7 @@ abstract interface org.ensodai.avalonmediacard.contract.rpc/AdminRpcService { //
     abstract suspend fun getGlobalIntegrationSettings(): org.ensodai.avalonmediacard.contract.admin/GlobalIntegrationSettingsDto // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.getGlobalIntegrationSettings|getGlobalIntegrationSettings(){}[0]
     abstract suspend fun getPluginProxySettings(): kotlin.collections/List<org.ensodai.avalonmediacard.contract.admin/PluginProxySettingDto> // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.getPluginProxySettings|getPluginProxySettings(){}[0]
     abstract suspend fun getSystemInfo(): org.ensodai.avalonmediacard.contract.admin/ServerSystemInfoDto // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.getSystemInfo|getSystemInfo(){}[0]
+    abstract suspend fun getTmdbProxySetting(): org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.getTmdbProxySetting|getTmdbProxySetting(){}[0]
     abstract suspend fun getUsers(): kotlin.collections/List<org.ensodai.avalonmediacard.contract.admin/UserDto> // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.getUsers|getUsers(){}[0]
     abstract suspend fun reloadPlugins(): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.reloadPlugins|reloadPlugins(){}[0]
     abstract suspend fun resetUserPassword(org.ensodai.avalonmediacard.contract.common/UserId, kotlin/String): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.resetUserPassword|resetUserPassword(org.ensodai.avalonmediacard.contract.common.UserId;kotlin.String){}[0]
@@ -968,11 +969,13 @@ abstract interface org.ensodai.avalonmediacard.contract.rpc/AdminRpcService { //
     abstract suspend fun testPluginProxy(org.ensodai.avalonmediacard.contract.admin/TestPluginProxyRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.testPluginProxy|testPluginProxy(org.ensodai.avalonmediacard.contract.admin.TestPluginProxyRequest){}[0]
     abstract suspend fun testProwlarrConnection(kotlin/String, kotlin/String): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.testProwlarrConnection|testProwlarrConnection(kotlin.String;kotlin.String){}[0]
     abstract suspend fun testTmdbConnection(kotlin/String): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.testTmdbConnection|testTmdbConnection(kotlin.String){}[0]
+    abstract suspend fun testTmdbProxy(org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.testTmdbProxy|testTmdbProxy(org.ensodai.avalonmediacard.contract.admin.TestTmdbProxyRequest){}[0]
     abstract suspend fun testTorrServerConnection(kotlin/String, kotlin/String?, kotlin/String?): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.testTorrServerConnection|testTorrServerConnection(kotlin.String;kotlin.String?;kotlin.String?){}[0]
     abstract suspend fun updateGlobalIntegrationSettings(org.ensodai.avalonmediacard.contract.admin/UpdateGlobalIntegrationSettingsRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.updateGlobalIntegrationSettings|updateGlobalIntegrationSettings(org.ensodai.avalonmediacard.contract.admin.UpdateGlobalIntegrationSettingsRequest){}[0]
     abstract suspend fun updateJackettSettings(org.ensodai.avalonmediacard.contract.admin/UpdateJackettSettingsRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.updateJackettSettings|updateJackettSettings(org.ensodai.avalonmediacard.contract.admin.UpdateJackettSettingsRequest){}[0]
     abstract suspend fun updatePluginProxySetting(org.ensodai.avalonmediacard.contract.admin/UpdatePluginProxyRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.updatePluginProxySetting|updatePluginProxySetting(org.ensodai.avalonmediacard.contract.admin.UpdatePluginProxyRequest){}[0]
     abstract suspend fun updateProwlarrSettings(org.ensodai.avalonmediacard.contract.admin/UpdateProwlarrSettingsRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.updateProwlarrSettings|updateProwlarrSettings(org.ensodai.avalonmediacard.contract.admin.UpdateProwlarrSettingsRequest){}[0]
+    abstract suspend fun updateTmdbProxySetting(org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.updateTmdbProxySetting|updateTmdbProxySetting(org.ensodai.avalonmediacard.contract.admin.UpdateTmdbProxyRequest){}[0]
     abstract suspend fun updateTmdbSettings(org.ensodai.avalonmediacard.contract.admin/UpdateTmdbSettingsRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.updateTmdbSettings|updateTmdbSettings(org.ensodai.avalonmediacard.contract.admin.UpdateTmdbSettingsRequest){}[0]
     abstract suspend fun updateTorrServerSettings(org.ensodai.avalonmediacard.contract.admin/UpdateTorrServerSettingsRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.updateTorrServerSettings|updateTorrServerSettings(org.ensodai.avalonmediacard.contract.admin.UpdateTorrServerSettingsRequest){}[0]
     abstract suspend fun updateUserRole(org.ensodai.avalonmediacard.contract.common/UserId, org.ensodai.avalonmediacard.contract.model/UserRole): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.updateUserRole|updateUserRole(org.ensodai.avalonmediacard.contract.common.UserId;org.ensodai.avalonmediacard.contract.model.UserRole){}[0]
@@ -990,6 +993,7 @@ abstract interface org.ensodai.avalonmediacard.contract.rpc/AdminRpcService { //
         final suspend fun getGlobalIntegrationSettings(): org.ensodai.avalonmediacard.contract.admin/GlobalIntegrationSettingsDto // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.getGlobalIntegrationSettings|getGlobalIntegrationSettings(){}[0]
         final suspend fun getPluginProxySettings(): kotlin.collections/List<org.ensodai.avalonmediacard.contract.admin/PluginProxySettingDto> // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.getPluginProxySettings|getPluginProxySettings(){}[0]
         final suspend fun getSystemInfo(): org.ensodai.avalonmediacard.contract.admin/ServerSystemInfoDto // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.getSystemInfo|getSystemInfo(){}[0]
+        final suspend fun getTmdbProxySetting(): org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.getTmdbProxySetting|getTmdbProxySetting(){}[0]
         final suspend fun getUsers(): kotlin.collections/List<org.ensodai.avalonmediacard.contract.admin/UserDto> // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.getUsers|getUsers(){}[0]
         final suspend fun reloadPlugins(): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.reloadPlugins|reloadPlugins(){}[0]
         final suspend fun resetUserPassword(org.ensodai.avalonmediacard.contract.common/UserId, kotlin/String): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.resetUserPassword|resetUserPassword(org.ensodai.avalonmediacard.contract.common.UserId;kotlin.String){}[0]
@@ -997,11 +1001,13 @@ abstract interface org.ensodai.avalonmediacard.contract.rpc/AdminRpcService { //
         final suspend fun testPluginProxy(org.ensodai.avalonmediacard.contract.admin/TestPluginProxyRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.testPluginProxy|testPluginProxy(org.ensodai.avalonmediacard.contract.admin.TestPluginProxyRequest){}[0]
         final suspend fun testProwlarrConnection(kotlin/String, kotlin/String): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.testProwlarrConnection|testProwlarrConnection(kotlin.String;kotlin.String){}[0]
         final suspend fun testTmdbConnection(kotlin/String): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.testTmdbConnection|testTmdbConnection(kotlin.String){}[0]
+        final suspend fun testTmdbProxy(org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.testTmdbProxy|testTmdbProxy(org.ensodai.avalonmediacard.contract.admin.TestTmdbProxyRequest){}[0]
         final suspend fun testTorrServerConnection(kotlin/String, kotlin/String?, kotlin/String?): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.testTorrServerConnection|testTorrServerConnection(kotlin.String;kotlin.String?;kotlin.String?){}[0]
         final suspend fun updateGlobalIntegrationSettings(org.ensodai.avalonmediacard.contract.admin/UpdateGlobalIntegrationSettingsRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.updateGlobalIntegrationSettings|updateGlobalIntegrationSettings(org.ensodai.avalonmediacard.contract.admin.UpdateGlobalIntegrationSettingsRequest){}[0]
         final suspend fun updateJackettSettings(org.ensodai.avalonmediacard.contract.admin/UpdateJackettSettingsRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.updateJackettSettings|updateJackettSettings(org.ensodai.avalonmediacard.contract.admin.UpdateJackettSettingsRequest){}[0]
         final suspend fun updatePluginProxySetting(org.ensodai.avalonmediacard.contract.admin/UpdatePluginProxyRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.updatePluginProxySetting|updatePluginProxySetting(org.ensodai.avalonmediacard.contract.admin.UpdatePluginProxyRequest){}[0]
         final suspend fun updateProwlarrSettings(org.ensodai.avalonmediacard.contract.admin/UpdateProwlarrSettingsRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.updateProwlarrSettings|updateProwlarrSettings(org.ensodai.avalonmediacard.contract.admin.UpdateProwlarrSettingsRequest){}[0]
+        final suspend fun updateTmdbProxySetting(org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.updateTmdbProxySetting|updateTmdbProxySetting(org.ensodai.avalonmediacard.contract.admin.UpdateTmdbProxyRequest){}[0]
         final suspend fun updateTmdbSettings(org.ensodai.avalonmediacard.contract.admin/UpdateTmdbSettingsRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.updateTmdbSettings|updateTmdbSettings(org.ensodai.avalonmediacard.contract.admin.UpdateTmdbSettingsRequest){}[0]
         final suspend fun updateTorrServerSettings(org.ensodai.avalonmediacard.contract.admin/UpdateTorrServerSettingsRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.updateTorrServerSettings|updateTorrServerSettings(org.ensodai.avalonmediacard.contract.admin.UpdateTorrServerSettingsRequest){}[0]
         final suspend fun updateUserRole(org.ensodai.avalonmediacard.contract.common/UserId, org.ensodai.avalonmediacard.contract.model/UserRole): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.updateUserRole|updateUserRole(org.ensodai.avalonmediacard.contract.common.UserId;org.ensodai.avalonmediacard.contract.model.UserRole){}[0]
@@ -5121,6 +5127,101 @@ final class org.ensodai.avalonmediacard.contract.admin/TestPluginProxyRequest { 
     }
 }
 
+final class org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest { // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest|null[0]
+    constructor <init>(org.ensodai.avalonmediacard.contract.admin/ProxyType = ..., kotlin/String, kotlin/Int, kotlin/String? = ..., kotlin/String? = ..., kotlin/Boolean = ..., kotlin/Boolean = ...) // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.<init>|<init>(org.ensodai.avalonmediacard.contract.admin.ProxyType;kotlin.String;kotlin.Int;kotlin.String?;kotlin.String?;kotlin.Boolean;kotlin.Boolean){}[0]
+
+    final val host // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.host|{}host[0]
+        final fun <get-host>(): kotlin/String // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.host.<get-host>|<get-host>(){}[0]
+    final val password // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.password|{}password[0]
+        final fun <get-password>(): kotlin/String? // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.password.<get-password>|<get-password>(){}[0]
+    final val port // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.port|{}port[0]
+        final fun <get-port>(): kotlin/Int // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.port.<get-port>|<get-port>(){}[0]
+    final val proxyApi // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.proxyApi|{}proxyApi[0]
+        final fun <get-proxyApi>(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.proxyApi.<get-proxyApi>|<get-proxyApi>(){}[0]
+    final val proxyImages // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.proxyImages|{}proxyImages[0]
+        final fun <get-proxyImages>(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.proxyImages.<get-proxyImages>|<get-proxyImages>(){}[0]
+    final val type // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.type|{}type[0]
+        final fun <get-type>(): org.ensodai.avalonmediacard.contract.admin/ProxyType // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.type.<get-type>|<get-type>(){}[0]
+    final val username // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.username|{}username[0]
+        final fun <get-username>(): kotlin/String? // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.username.<get-username>|<get-username>(){}[0]
+
+    final fun component1(): org.ensodai.avalonmediacard.contract.admin/ProxyType // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.component1|component1(){}[0]
+    final fun component2(): kotlin/String // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.component2|component2(){}[0]
+    final fun component3(): kotlin/Int // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.component3|component3(){}[0]
+    final fun component4(): kotlin/String? // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.component4|component4(){}[0]
+    final fun component5(): kotlin/String? // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.component5|component5(){}[0]
+    final fun component6(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.component6|component6(){}[0]
+    final fun component7(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.component7|component7(){}[0]
+    final fun copy(org.ensodai.avalonmediacard.contract.admin/ProxyType = ..., kotlin/String = ..., kotlin/Int = ..., kotlin/String? = ..., kotlin/String? = ..., kotlin/Boolean = ..., kotlin/Boolean = ...): org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.copy|copy(org.ensodai.avalonmediacard.contract.admin.ProxyType;kotlin.String;kotlin.Int;kotlin.String?;kotlin.String?;kotlin.Boolean;kotlin.Boolean){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest> { // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.$serializer|null[0]
+        final val descriptor // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest) // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;org.ensodai.avalonmediacard.contract.admin.TestTmdbProxyRequest){}[0]
+    }
+
+    final object Companion { // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.Companion|null[0]
+        final val $childSerializers // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.Companion.$childSerializers|{}$childSerializers[0]
+
+        final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest> // org.ensodai.avalonmediacard.contract.admin/TestTmdbProxyRequest.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto { // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto|null[0]
+    constructor <init>(kotlin/Boolean = ..., org.ensodai.avalonmediacard.contract.admin/ProxyType = ..., kotlin/String = ..., kotlin/Int = ..., kotlin/String? = ..., kotlin/String? = ..., kotlin/Boolean = ..., kotlin/Boolean = ...) // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.<init>|<init>(kotlin.Boolean;org.ensodai.avalonmediacard.contract.admin.ProxyType;kotlin.String;kotlin.Int;kotlin.String?;kotlin.String?;kotlin.Boolean;kotlin.Boolean){}[0]
+
+    final val host // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.host|{}host[0]
+        final fun <get-host>(): kotlin/String // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.host.<get-host>|<get-host>(){}[0]
+    final val isEnabled // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.isEnabled|{}isEnabled[0]
+        final fun <get-isEnabled>(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.isEnabled.<get-isEnabled>|<get-isEnabled>(){}[0]
+    final val password // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.password|{}password[0]
+        final fun <get-password>(): kotlin/String? // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.password.<get-password>|<get-password>(){}[0]
+    final val port // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.port|{}port[0]
+        final fun <get-port>(): kotlin/Int // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.port.<get-port>|<get-port>(){}[0]
+    final val proxyApi // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.proxyApi|{}proxyApi[0]
+        final fun <get-proxyApi>(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.proxyApi.<get-proxyApi>|<get-proxyApi>(){}[0]
+    final val proxyImages // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.proxyImages|{}proxyImages[0]
+        final fun <get-proxyImages>(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.proxyImages.<get-proxyImages>|<get-proxyImages>(){}[0]
+    final val type // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.type|{}type[0]
+        final fun <get-type>(): org.ensodai.avalonmediacard.contract.admin/ProxyType // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.type.<get-type>|<get-type>(){}[0]
+    final val username // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.username|{}username[0]
+        final fun <get-username>(): kotlin/String? // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.username.<get-username>|<get-username>(){}[0]
+
+    final fun component1(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.component1|component1(){}[0]
+    final fun component2(): org.ensodai.avalonmediacard.contract.admin/ProxyType // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.component2|component2(){}[0]
+    final fun component3(): kotlin/String // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.component3|component3(){}[0]
+    final fun component4(): kotlin/Int // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.component4|component4(){}[0]
+    final fun component5(): kotlin/String? // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.component5|component5(){}[0]
+    final fun component6(): kotlin/String? // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.component6|component6(){}[0]
+    final fun component7(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.component7|component7(){}[0]
+    final fun component8(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.component8|component8(){}[0]
+    final fun copy(kotlin/Boolean = ..., org.ensodai.avalonmediacard.contract.admin/ProxyType = ..., kotlin/String = ..., kotlin/Int = ..., kotlin/String? = ..., kotlin/String? = ..., kotlin/Boolean = ..., kotlin/Boolean = ...): org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.copy|copy(kotlin.Boolean;org.ensodai.avalonmediacard.contract.admin.ProxyType;kotlin.String;kotlin.Int;kotlin.String?;kotlin.String?;kotlin.Boolean;kotlin.Boolean){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto> { // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.$serializer|null[0]
+        final val descriptor // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto) // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;org.ensodai.avalonmediacard.contract.admin.TmdbProxySettingDto){}[0]
+    }
+
+    final object Companion { // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.Companion|null[0]
+        final val $childSerializers // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.Companion.$childSerializers|{}$childSerializers[0]
+
+        final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto> // org.ensodai.avalonmediacard.contract.admin/TmdbProxySettingDto.Companion.serializer|serializer(){}[0]
+    }
+}
+
 final class org.ensodai.avalonmediacard.contract.admin/UpdateGlobalIntegrationSettingsRequest { // org.ensodai.avalonmediacard.contract.admin/UpdateGlobalIntegrationSettingsRequest|null[0]
     constructor <init>(kotlin/String?, kotlin/Boolean? = ..., kotlin/String?, kotlin/String?, kotlin/String?, kotlin/Boolean? = ..., kotlin/Boolean? = ..., kotlin/String? = ..., kotlin/String? = ..., kotlin/Boolean? = ..., kotlin/String? = ..., kotlin/String? = ..., kotlin/Boolean? = ...) // org.ensodai.avalonmediacard.contract.admin/UpdateGlobalIntegrationSettingsRequest.<init>|<init>(kotlin.String?;kotlin.Boolean?;kotlin.String?;kotlin.String?;kotlin.String?;kotlin.Boolean?;kotlin.Boolean?;kotlin.String?;kotlin.String?;kotlin.Boolean?;kotlin.String?;kotlin.String?;kotlin.Boolean?){}[0]
 
@@ -5290,6 +5391,55 @@ final class org.ensodai.avalonmediacard.contract.admin/UpdateProwlarrSettingsReq
 
     final object Companion { // org.ensodai.avalonmediacard.contract.admin/UpdateProwlarrSettingsRequest.Companion|null[0]
         final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.admin/UpdateProwlarrSettingsRequest> // org.ensodai.avalonmediacard.contract.admin/UpdateProwlarrSettingsRequest.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest { // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest|null[0]
+    constructor <init>(kotlin/Boolean, org.ensodai.avalonmediacard.contract.admin/ProxyType = ..., kotlin/String, kotlin/Int, kotlin/String? = ..., kotlin/String? = ..., kotlin/Boolean = ..., kotlin/Boolean = ...) // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.<init>|<init>(kotlin.Boolean;org.ensodai.avalonmediacard.contract.admin.ProxyType;kotlin.String;kotlin.Int;kotlin.String?;kotlin.String?;kotlin.Boolean;kotlin.Boolean){}[0]
+
+    final val host // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.host|{}host[0]
+        final fun <get-host>(): kotlin/String // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.host.<get-host>|<get-host>(){}[0]
+    final val isEnabled // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.isEnabled|{}isEnabled[0]
+        final fun <get-isEnabled>(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.isEnabled.<get-isEnabled>|<get-isEnabled>(){}[0]
+    final val password // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.password|{}password[0]
+        final fun <get-password>(): kotlin/String? // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.password.<get-password>|<get-password>(){}[0]
+    final val port // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.port|{}port[0]
+        final fun <get-port>(): kotlin/Int // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.port.<get-port>|<get-port>(){}[0]
+    final val proxyApi // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.proxyApi|{}proxyApi[0]
+        final fun <get-proxyApi>(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.proxyApi.<get-proxyApi>|<get-proxyApi>(){}[0]
+    final val proxyImages // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.proxyImages|{}proxyImages[0]
+        final fun <get-proxyImages>(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.proxyImages.<get-proxyImages>|<get-proxyImages>(){}[0]
+    final val type // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.type|{}type[0]
+        final fun <get-type>(): org.ensodai.avalonmediacard.contract.admin/ProxyType // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.type.<get-type>|<get-type>(){}[0]
+    final val username // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.username|{}username[0]
+        final fun <get-username>(): kotlin/String? // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.username.<get-username>|<get-username>(){}[0]
+
+    final fun component1(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.component1|component1(){}[0]
+    final fun component2(): org.ensodai.avalonmediacard.contract.admin/ProxyType // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.component2|component2(){}[0]
+    final fun component3(): kotlin/String // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.component3|component3(){}[0]
+    final fun component4(): kotlin/Int // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.component4|component4(){}[0]
+    final fun component5(): kotlin/String? // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.component5|component5(){}[0]
+    final fun component6(): kotlin/String? // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.component6|component6(){}[0]
+    final fun component7(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.component7|component7(){}[0]
+    final fun component8(): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.component8|component8(){}[0]
+    final fun copy(kotlin/Boolean = ..., org.ensodai.avalonmediacard.contract.admin/ProxyType = ..., kotlin/String = ..., kotlin/Int = ..., kotlin/String? = ..., kotlin/String? = ..., kotlin/Boolean = ..., kotlin/Boolean = ...): org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.copy|copy(kotlin.Boolean;org.ensodai.avalonmediacard.contract.admin.ProxyType;kotlin.String;kotlin.Int;kotlin.String?;kotlin.String?;kotlin.Boolean;kotlin.Boolean){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest> { // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.$serializer|null[0]
+        final val descriptor // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest) // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;org.ensodai.avalonmediacard.contract.admin.UpdateTmdbProxyRequest){}[0]
+    }
+
+    final object Companion { // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.Companion|null[0]
+        final val $childSerializers // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.Companion.$childSerializers|{}$childSerializers[0]
+
+        final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest> // org.ensodai.avalonmediacard.contract.admin/UpdateTmdbProxyRequest.Companion.serializer|serializer(){}[0]
     }
 }
 

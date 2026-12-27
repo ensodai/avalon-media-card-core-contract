@@ -258,6 +258,89 @@ public final class org/ensodai/avalonmediacard/contract/admin/TestPluginProxyReq
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
+public final class org/ensodai/avalonmediacard/contract/admin/TestTmdbProxyRequest {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/admin/TestTmdbProxyRequest$Companion;
+	public fun <init> (Lorg/ensodai/avalonmediacard/contract/admin/ProxyType;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;ZZ)V
+	public synthetic fun <init> (Lorg/ensodai/avalonmediacard/contract/admin/ProxyType;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Lorg/ensodai/avalonmediacard/contract/admin/ProxyType;
+	public final fun component2 ()Ljava/lang/String;
+	public final fun component3 ()I
+	public final fun component4 ()Ljava/lang/String;
+	public final fun component5 ()Ljava/lang/String;
+	public final fun component6 ()Z
+	public final fun component7 ()Z
+	public final fun copy (Lorg/ensodai/avalonmediacard/contract/admin/ProxyType;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;ZZ)Lorg/ensodai/avalonmediacard/contract/admin/TestTmdbProxyRequest;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/admin/TestTmdbProxyRequest;Lorg/ensodai/avalonmediacard/contract/admin/ProxyType;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;ZZILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/admin/TestTmdbProxyRequest;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getHost ()Ljava/lang/String;
+	public final fun getPassword ()Ljava/lang/String;
+	public final fun getPort ()I
+	public final fun getProxyApi ()Z
+	public final fun getProxyImages ()Z
+	public final fun getType ()Lorg/ensodai/avalonmediacard/contract/admin/ProxyType;
+	public final fun getUsername ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/admin/TestTmdbProxyRequest$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/admin/TestTmdbProxyRequest$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/admin/TestTmdbProxyRequest;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/admin/TestTmdbProxyRequest;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/admin/TestTmdbProxyRequest$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/admin/TmdbProxySettingDto {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/admin/TmdbProxySettingDto$Companion;
+	public fun <init> ()V
+	public fun <init> (ZLorg/ensodai/avalonmediacard/contract/admin/ProxyType;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;ZZ)V
+	public synthetic fun <init> (ZLorg/ensodai/avalonmediacard/contract/admin/ProxyType;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Z
+	public final fun component2 ()Lorg/ensodai/avalonmediacard/contract/admin/ProxyType;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()I
+	public final fun component5 ()Ljava/lang/String;
+	public final fun component6 ()Ljava/lang/String;
+	public final fun component7 ()Z
+	public final fun component8 ()Z
+	public final fun copy (ZLorg/ensodai/avalonmediacard/contract/admin/ProxyType;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;ZZ)Lorg/ensodai/avalonmediacard/contract/admin/TmdbProxySettingDto;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/admin/TmdbProxySettingDto;ZLorg/ensodai/avalonmediacard/contract/admin/ProxyType;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;ZZILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/admin/TmdbProxySettingDto;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getHost ()Ljava/lang/String;
+	public final fun getPassword ()Ljava/lang/String;
+	public final fun getPort ()I
+	public final fun getProxyApi ()Z
+	public final fun getProxyImages ()Z
+	public final fun getType ()Lorg/ensodai/avalonmediacard/contract/admin/ProxyType;
+	public final fun getUsername ()Ljava/lang/String;
+	public fun hashCode ()I
+	public final fun isEnabled ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/admin/TmdbProxySettingDto$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/admin/TmdbProxySettingDto$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/admin/TmdbProxySettingDto;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/admin/TmdbProxySettingDto;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/admin/TmdbProxySettingDto$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class org/ensodai/avalonmediacard/contract/admin/UpdateGlobalIntegrationSettingsRequest {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/admin/UpdateGlobalIntegrationSettingsRequest$Companion;
 	public fun <init> (Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;)V
@@ -411,6 +494,48 @@ public final synthetic class org/ensodai/avalonmediacard/contract/admin/UpdatePr
 }
 
 public final class org/ensodai/avalonmediacard/contract/admin/UpdateProwlarrSettingsRequest$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/admin/UpdateTmdbProxyRequest {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/admin/UpdateTmdbProxyRequest$Companion;
+	public fun <init> (ZLorg/ensodai/avalonmediacard/contract/admin/ProxyType;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;ZZ)V
+	public synthetic fun <init> (ZLorg/ensodai/avalonmediacard/contract/admin/ProxyType;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()Z
+	public final fun component2 ()Lorg/ensodai/avalonmediacard/contract/admin/ProxyType;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun component4 ()I
+	public final fun component5 ()Ljava/lang/String;
+	public final fun component6 ()Ljava/lang/String;
+	public final fun component7 ()Z
+	public final fun component8 ()Z
+	public final fun copy (ZLorg/ensodai/avalonmediacard/contract/admin/ProxyType;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;ZZ)Lorg/ensodai/avalonmediacard/contract/admin/UpdateTmdbProxyRequest;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/admin/UpdateTmdbProxyRequest;ZLorg/ensodai/avalonmediacard/contract/admin/ProxyType;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;ZZILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/admin/UpdateTmdbProxyRequest;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getHost ()Ljava/lang/String;
+	public final fun getPassword ()Ljava/lang/String;
+	public final fun getPort ()I
+	public final fun getProxyApi ()Z
+	public final fun getProxyImages ()Z
+	public final fun getType ()Lorg/ensodai/avalonmediacard/contract/admin/ProxyType;
+	public final fun getUsername ()Ljava/lang/String;
+	public fun hashCode ()I
+	public final fun isEnabled ()Z
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/admin/UpdateTmdbProxyRequest$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/admin/UpdateTmdbProxyRequest$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/admin/UpdateTmdbProxyRequest;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/admin/UpdateTmdbProxyRequest;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/admin/UpdateTmdbProxyRequest$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
@@ -6943,6 +7068,7 @@ public abstract interface class org/ensodai/avalonmediacard/contract/rpc/AdminRp
 	public abstract fun getGlobalIntegrationSettings (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun getPluginProxySettings (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun getSystemInfo (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun getTmdbProxySetting (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun getUsers (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun reloadPlugins (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun resetUserPassword-5m1lc88 (Lkotlin/uuid/Uuid;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
@@ -6950,11 +7076,13 @@ public abstract interface class org/ensodai/avalonmediacard/contract/rpc/AdminRp
 	public abstract fun testPluginProxy (Lorg/ensodai/avalonmediacard/contract/admin/TestPluginProxyRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun testProwlarrConnection (Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun testTmdbConnection (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun testTmdbProxy (Lorg/ensodai/avalonmediacard/contract/admin/TestTmdbProxyRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun testTorrServerConnection (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun updateGlobalIntegrationSettings (Lorg/ensodai/avalonmediacard/contract/admin/UpdateGlobalIntegrationSettingsRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun updateJackettSettings (Lorg/ensodai/avalonmediacard/contract/admin/UpdateJackettSettingsRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun updatePluginProxySetting (Lorg/ensodai/avalonmediacard/contract/admin/UpdatePluginProxyRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun updateProwlarrSettings (Lorg/ensodai/avalonmediacard/contract/admin/UpdateProwlarrSettingsRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun updateTmdbProxySetting (Lorg/ensodai/avalonmediacard/contract/admin/UpdateTmdbProxyRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun updateTmdbSettings (Lorg/ensodai/avalonmediacard/contract/admin/UpdateTmdbSettingsRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun updateTorrServerSettings (Lorg/ensodai/avalonmediacard/contract/admin/UpdateTorrServerSettingsRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun updateUserRole-5m1lc88 (Lkotlin/uuid/Uuid;Lorg/ensodai/avalonmediacard/contract/model/UserRole;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
@@ -6973,6 +7101,7 @@ public final class org/ensodai/avalonmediacard/contract/rpc/AdminRpcService$$rpc
 	public fun getGlobalIntegrationSettings (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun getPluginProxySettings (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun getSystemInfo (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun getTmdbProxySetting (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun getUsers (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun reloadPlugins (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun resetUserPassword-5m1lc88 (Lkotlin/uuid/Uuid;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
@@ -6980,11 +7109,13 @@ public final class org/ensodai/avalonmediacard/contract/rpc/AdminRpcService$$rpc
 	public fun testPluginProxy (Lorg/ensodai/avalonmediacard/contract/admin/TestPluginProxyRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun testProwlarrConnection (Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun testTmdbConnection (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun testTmdbProxy (Lorg/ensodai/avalonmediacard/contract/admin/TestTmdbProxyRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun testTorrServerConnection (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun updateGlobalIntegrationSettings (Lorg/ensodai/avalonmediacard/contract/admin/UpdateGlobalIntegrationSettingsRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun updateJackettSettings (Lorg/ensodai/avalonmediacard/contract/admin/UpdateJackettSettingsRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun updatePluginProxySetting (Lorg/ensodai/avalonmediacard/contract/admin/UpdatePluginProxyRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun updateProwlarrSettings (Lorg/ensodai/avalonmediacard/contract/admin/UpdateProwlarrSettingsRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun updateTmdbProxySetting (Lorg/ensodai/avalonmediacard/contract/admin/UpdateTmdbProxyRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun updateTmdbSettings (Lorg/ensodai/avalonmediacard/contract/admin/UpdateTmdbSettingsRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun updateTorrServerSettings (Lorg/ensodai/avalonmediacard/contract/admin/UpdateTorrServerSettingsRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun updateUserRole-5m1lc88 (Lkotlin/uuid/Uuid;Lorg/ensodai/avalonmediacard/contract/model/UserRole;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
