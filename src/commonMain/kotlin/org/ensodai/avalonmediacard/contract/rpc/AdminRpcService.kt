@@ -8,6 +8,7 @@ import org.ensodai.avalonmediacard.contract.admin.PluginProxySettingDto
 import org.ensodai.avalonmediacard.contract.admin.ServerSystemInfoDto
 import org.ensodai.avalonmediacard.contract.admin.TestPluginProxyRequest
 import org.ensodai.avalonmediacard.contract.admin.TestTmdbProxyRequest
+import org.ensodai.avalonmediacard.contract.admin.TmdbConnectionOutcome
 import org.ensodai.avalonmediacard.contract.admin.TmdbProxySettingDto
 import org.ensodai.avalonmediacard.contract.admin.UpdateGlobalIntegrationSettingsRequest
 import org.ensodai.avalonmediacard.contract.admin.UpdateJackettSettingsRequest
@@ -38,6 +39,7 @@ interface AdminRpcService {
     suspend fun updateProwlarrSettings(request: UpdateProwlarrSettingsRequest): AdminActionResponse
     suspend fun updateJackettSettings(request: UpdateJackettSettingsRequest): AdminActionResponse
     suspend fun testTmdbConnection(token: String): AdminActionResponse
+    suspend fun diagnoseTmdbConnection(token: String): TmdbConnectionOutcome
     suspend fun testTorrServerConnection(host: String, login: String?, password: String?): AdminActionResponse
     suspend fun testProwlarrConnection(url: String, apiKey: String): AdminActionResponse
     suspend fun testJackettConnection(url: String, apiKey: String): AdminActionResponse
