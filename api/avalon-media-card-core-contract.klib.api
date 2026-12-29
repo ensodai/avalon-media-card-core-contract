@@ -22,6 +22,59 @@ final enum class org.ensodai.avalonmediacard.contract.admin/ProxyType : kotlin/E
     }
 }
 
+final enum class org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason : kotlin/Enum<org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason> { // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason|null[0]
+    enum entry EMPTY_TOKEN // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason.EMPTY_TOKEN|null[0]
+    enum entry LOOKS_LIKE_V3_API_KEY // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason.LOOKS_LIKE_V3_API_KEY|null[0]
+    enum entry NETWORK_UNREACHABLE // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason.NETWORK_UNREACHABLE|null[0]
+    enum entry UNAUTHORIZED // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason.UNAUTHORIZED|null[0]
+    enum entry UNEXPECTED_ERROR // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason.UNEXPECTED_ERROR|null[0]
+
+    final val entries // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason> // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason> // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason.values|values#static(){}[0]
+
+    final object Companion : kotlinx.serialization.internal/SerializerFactory { // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason> // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason.Companion.serializer|serializer(){}[0]
+        final fun serializer(kotlin/Array<out kotlinx.serialization/KSerializer<*>>...): kotlinx.serialization/KSerializer<*> // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason.Companion.serializer|serializer(kotlin.Array<out|kotlinx.serialization.KSerializer<*>>...){}[0]
+    }
+}
+
+final enum class org.ensodai.avalonmediacard.contract.auth/CatalogSetupState : kotlin/Enum<org.ensodai.avalonmediacard.contract.auth/CatalogSetupState> { // org.ensodai.avalonmediacard.contract.auth/CatalogSetupState|null[0]
+    enum entry CONFIGURED // org.ensodai.avalonmediacard.contract.auth/CatalogSetupState.CONFIGURED|null[0]
+    enum entry MISSING_TMDB_TOKEN // org.ensodai.avalonmediacard.contract.auth/CatalogSetupState.MISSING_TMDB_TOKEN|null[0]
+
+    final val entries // org.ensodai.avalonmediacard.contract.auth/CatalogSetupState.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<org.ensodai.avalonmediacard.contract.auth/CatalogSetupState> // org.ensodai.avalonmediacard.contract.auth/CatalogSetupState.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): org.ensodai.avalonmediacard.contract.auth/CatalogSetupState // org.ensodai.avalonmediacard.contract.auth/CatalogSetupState.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<org.ensodai.avalonmediacard.contract.auth/CatalogSetupState> // org.ensodai.avalonmediacard.contract.auth/CatalogSetupState.values|values#static(){}[0]
+
+    final object Companion : kotlinx.serialization.internal/SerializerFactory { // org.ensodai.avalonmediacard.contract.auth/CatalogSetupState.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.auth/CatalogSetupState> // org.ensodai.avalonmediacard.contract.auth/CatalogSetupState.Companion.serializer|serializer(){}[0]
+        final fun serializer(kotlin/Array<out kotlinx.serialization/KSerializer<*>>...): kotlinx.serialization/KSerializer<*> // org.ensodai.avalonmediacard.contract.auth/CatalogSetupState.Companion.serializer|serializer(kotlin.Array<out|kotlinx.serialization.KSerializer<*>>...){}[0]
+    }
+}
+
+final enum class org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason : kotlin/Enum<org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason> { // org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason|null[0]
+    enum entry ALREADY_INITIALIZED // org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason.ALREADY_INITIALIZED|null[0]
+    enum entry PASSWORD_TOO_SHORT // org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason.PASSWORD_TOO_SHORT|null[0]
+    enum entry USERNAME_TAKEN // org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason.USERNAME_TAKEN|null[0]
+    enum entry USERNAME_TOO_SHORT // org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason.USERNAME_TOO_SHORT|null[0]
+
+    final val entries // org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason> // org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason // org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason> // org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason.values|values#static(){}[0]
+
+    final object Companion : kotlinx.serialization.internal/SerializerFactory { // org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason> // org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason.Companion.serializer|serializer(){}[0]
+        final fun serializer(kotlin/Array<out kotlinx.serialization/KSerializer<*>>...): kotlinx.serialization/KSerializer<*> // org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason.Companion.serializer|serializer(kotlin.Array<out|kotlinx.serialization.KSerializer<*>>...){}[0]
+    }
+}
+
 final enum class org.ensodai.avalonmediacard.contract.classification/AnimeSubType : kotlin/Enum<org.ensodai.avalonmediacard.contract.classification/AnimeSubType> { // org.ensodai.avalonmediacard.contract.classification/AnimeSubType|null[0]
     enum entry ANIME_INSPIRED // org.ensodai.avalonmediacard.contract.classification/AnimeSubType.ANIME_INSPIRED|null[0]
     enum entry CHINESE_DONGHUA // org.ensodai.avalonmediacard.contract.classification/AnimeSubType.CHINESE_DONGHUA|null[0]
@@ -958,6 +1011,7 @@ abstract interface org.ensodai.avalonmediacard.contract.rpc/AdminRpcService { //
     abstract suspend fun clearMediaCache(): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.clearMediaCache|clearMediaCache(){}[0]
     abstract suspend fun createUser(org.ensodai.avalonmediacard.contract.admin/CreateUserRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.createUser|createUser(org.ensodai.avalonmediacard.contract.admin.CreateUserRequest){}[0]
     abstract suspend fun deleteUser(org.ensodai.avalonmediacard.contract.common/UserId): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.deleteUser|deleteUser(org.ensodai.avalonmediacard.contract.common.UserId){}[0]
+    abstract suspend fun diagnoseTmdbConnection(kotlin/String): org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.diagnoseTmdbConnection|diagnoseTmdbConnection(kotlin.String){}[0]
     abstract suspend fun getGlobalIntegrationSettings(): org.ensodai.avalonmediacard.contract.admin/GlobalIntegrationSettingsDto // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.getGlobalIntegrationSettings|getGlobalIntegrationSettings(){}[0]
     abstract suspend fun getPluginProxySettings(): kotlin.collections/List<org.ensodai.avalonmediacard.contract.admin/PluginProxySettingDto> // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.getPluginProxySettings|getPluginProxySettings(){}[0]
     abstract suspend fun getSystemInfo(): org.ensodai.avalonmediacard.contract.admin/ServerSystemInfoDto // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.getSystemInfo|getSystemInfo(){}[0]
@@ -990,6 +1044,7 @@ abstract interface org.ensodai.avalonmediacard.contract.rpc/AdminRpcService { //
         final suspend fun clearMediaCache(): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.clearMediaCache|clearMediaCache(){}[0]
         final suspend fun createUser(org.ensodai.avalonmediacard.contract.admin/CreateUserRequest): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.createUser|createUser(org.ensodai.avalonmediacard.contract.admin.CreateUserRequest){}[0]
         final suspend fun deleteUser(org.ensodai.avalonmediacard.contract.common/UserId): org.ensodai.avalonmediacard.contract.admin/AdminActionResponse // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.deleteUser|deleteUser(org.ensodai.avalonmediacard.contract.common.UserId){}[0]
+        final suspend fun diagnoseTmdbConnection(kotlin/String): org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.diagnoseTmdbConnection|diagnoseTmdbConnection(kotlin.String){}[0]
         final suspend fun getGlobalIntegrationSettings(): org.ensodai.avalonmediacard.contract.admin/GlobalIntegrationSettingsDto // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.getGlobalIntegrationSettings|getGlobalIntegrationSettings(){}[0]
         final suspend fun getPluginProxySettings(): kotlin.collections/List<org.ensodai.avalonmediacard.contract.admin/PluginProxySettingDto> // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.getPluginProxySettings|getPluginProxySettings(){}[0]
         final suspend fun getSystemInfo(): org.ensodai.avalonmediacard.contract.admin/ServerSystemInfoDto // org.ensodai.avalonmediacard.contract.rpc/AdminRpcService.$rpcServiceStub.getSystemInfo|getSystemInfo(){}[0]
@@ -1070,9 +1125,11 @@ abstract interface org.ensodai.avalonmediacard.contract.rpc/AiRecommendationsRpc
 
 abstract interface org.ensodai.avalonmediacard.contract.rpc/AuthRpcService { // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService|null[0]
     abstract suspend fun authenticate(kotlin/String): org.ensodai.avalonmediacard.contract.auth/AuthResponse? // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.authenticate|authenticate(kotlin.String){}[0]
+    abstract suspend fun createInitialAdmin(org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest): org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.createInitialAdmin|createInitialAdmin(org.ensodai.avalonmediacard.contract.auth.InitialAdminSetupRequest){}[0]
     abstract suspend fun exchangeOAuthCode(kotlin/String, kotlin/String): kotlin/Boolean // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.exchangeOAuthCode|exchangeOAuthCode(kotlin.String;kotlin.String){}[0]
     abstract suspend fun getIntegrationsStatus(): kotlin.collections/List<org.ensodai.avalonmediacard.contract.model/IntegrationStatus> // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.getIntegrationsStatus|getIntegrationsStatus(){}[0]
     abstract suspend fun getOAuthUrl(kotlin/String): kotlin/String // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.getOAuthUrl|getOAuthUrl(kotlin.String){}[0]
+    abstract suspend fun getSetupStatus(): org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.getSetupStatus|getSetupStatus(){}[0]
     abstract suspend fun login(org.ensodai.avalonmediacard.contract.auth/LoginRequest): org.ensodai.avalonmediacard.contract.auth/AuthResponse // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.login|login(org.ensodai.avalonmediacard.contract.auth.LoginRequest){}[0]
     abstract suspend fun register(org.ensodai.avalonmediacard.contract.auth/RegisterRequest): org.ensodai.avalonmediacard.contract.auth/AuthResponse // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.register|register(org.ensodai.avalonmediacard.contract.auth.RegisterRequest){}[0]
     abstract suspend fun updateLocale(kotlin/String): kotlin/Boolean // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.updateLocale|updateLocale(kotlin.String){}[0]
@@ -1081,9 +1138,11 @@ abstract interface org.ensodai.avalonmediacard.contract.rpc/AuthRpcService { // 
         constructor <init>(kotlin/Long, kotlinx.rpc/RpcClient) // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.$rpcServiceStub.<init>|<init>(kotlin.Long;kotlinx.rpc.RpcClient){}[0]
 
         final suspend fun authenticate(kotlin/String): org.ensodai.avalonmediacard.contract.auth/AuthResponse? // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.$rpcServiceStub.authenticate|authenticate(kotlin.String){}[0]
+        final suspend fun createInitialAdmin(org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest): org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.$rpcServiceStub.createInitialAdmin|createInitialAdmin(org.ensodai.avalonmediacard.contract.auth.InitialAdminSetupRequest){}[0]
         final suspend fun exchangeOAuthCode(kotlin/String, kotlin/String): kotlin/Boolean // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.$rpcServiceStub.exchangeOAuthCode|exchangeOAuthCode(kotlin.String;kotlin.String){}[0]
         final suspend fun getIntegrationsStatus(): kotlin.collections/List<org.ensodai.avalonmediacard.contract.model/IntegrationStatus> // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.$rpcServiceStub.getIntegrationsStatus|getIntegrationsStatus(){}[0]
         final suspend fun getOAuthUrl(kotlin/String): kotlin/String // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.$rpcServiceStub.getOAuthUrl|getOAuthUrl(kotlin.String){}[0]
+        final suspend fun getSetupStatus(): org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.$rpcServiceStub.getSetupStatus|getSetupStatus(){}[0]
         final suspend fun login(org.ensodai.avalonmediacard.contract.auth/LoginRequest): org.ensodai.avalonmediacard.contract.auth/AuthResponse // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.$rpcServiceStub.login|login(org.ensodai.avalonmediacard.contract.auth.LoginRequest){}[0]
         final suspend fun register(org.ensodai.avalonmediacard.contract.auth/RegisterRequest): org.ensodai.avalonmediacard.contract.auth/AuthResponse // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.$rpcServiceStub.register|register(org.ensodai.avalonmediacard.contract.auth.RegisterRequest){}[0]
         final suspend fun updateLocale(kotlin/String): kotlin/Boolean // org.ensodai.avalonmediacard.contract.rpc/AuthRpcService.$rpcServiceStub.updateLocale|updateLocale(kotlin.String){}[0]
@@ -1395,6 +1454,153 @@ sealed interface <#A: out kotlin/Any?, #B: out org.ensodai.avalonmediacard.contr
         final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.common/DomainResult.Failure.equals|equals(kotlin.Any?){}[0]
         final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.common/DomainResult.Failure.hashCode|hashCode(){}[0]
         final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.common/DomainResult.Failure.toString|toString(){}[0]
+    }
+}
+
+sealed interface org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome { // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome|null[0]
+    final class Failed : org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome { // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed|null[0]
+        constructor <init>(org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason) // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed.<init>|<init>(org.ensodai.avalonmediacard.contract.admin.TmdbConnectionFailureReason){}[0]
+
+        final val reason // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed.reason|{}reason[0]
+            final fun <get-reason>(): org.ensodai.avalonmediacard.contract.admin/TmdbConnectionFailureReason // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed.reason.<get-reason>|<get-reason>(){}[0]
+
+        final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed.toString|toString(){}[0]
+
+        final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed> { // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed.$serializer|null[0]
+            final val descriptor // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed.$serializer.descriptor|{}descriptor[0]
+                final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+            final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed.$serializer.childSerializers|childSerializers(){}[0]
+            final fun deserialize(kotlinx.serialization.encoding/Decoder): org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+            final fun serialize(kotlinx.serialization.encoding/Encoder, org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed) // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;org.ensodai.avalonmediacard.contract.admin.TmdbConnectionOutcome.Failed){}[0]
+        }
+
+        final object Companion { // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed.Companion|null[0]
+            final val $childSerializers // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed.Companion.$childSerializers|{}$childSerializers[0]
+
+            final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed> // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Failed.Companion.serializer|serializer(){}[0]
+        }
+    }
+
+    final object Companion : kotlinx.serialization.internal/SerializerFactory { // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome> // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Companion.serializer|serializer(){}[0]
+        final fun serializer(kotlin/Array<out kotlinx.serialization/KSerializer<*>>...): kotlinx.serialization/KSerializer<*> // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Companion.serializer|serializer(kotlin.Array<out|kotlinx.serialization.KSerializer<*>>...){}[0]
+    }
+
+    final object Connected : kotlinx.serialization.internal/SerializerFactory, org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome { // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Connected|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Connected.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Connected.hashCode|hashCode(){}[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Connected> // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Connected.serializer|serializer(){}[0]
+        final fun serializer(kotlin/Array<out kotlinx.serialization/KSerializer<*>>...): kotlinx.serialization/KSerializer<*> // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Connected.serializer|serializer(kotlin.Array<out|kotlinx.serialization.KSerializer<*>>...){}[0]
+        final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.admin/TmdbConnectionOutcome.Connected.toString|toString(){}[0]
+    }
+}
+
+sealed interface org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome { // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome|null[0]
+    final class Created : org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome { // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created|null[0]
+        constructor <init>(kotlin/String, org.ensodai.avalonmediacard.contract.common/UserId, kotlin/String, org.ensodai.avalonmediacard.contract.model/UserRole) // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.<init>|<init>(kotlin.String;org.ensodai.avalonmediacard.contract.common.UserId;kotlin.String;org.ensodai.avalonmediacard.contract.model.UserRole){}[0]
+
+        final val role // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.role|{}role[0]
+            final fun <get-role>(): org.ensodai.avalonmediacard.contract.model/UserRole // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.role.<get-role>|<get-role>(){}[0]
+        final val token // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.token|{}token[0]
+            final fun <get-token>(): kotlin/String // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.token.<get-token>|<get-token>(){}[0]
+        final val userId // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.userId|{}userId[0]
+            final fun <get-userId>(): org.ensodai.avalonmediacard.contract.common/UserId // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.userId.<get-userId>|<get-userId>(){}[0]
+        final val username // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.username|{}username[0]
+            final fun <get-username>(): kotlin/String // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.username.<get-username>|<get-username>(){}[0]
+
+        final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.toString|toString(){}[0]
+
+        final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created> { // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.$serializer|null[0]
+            final val descriptor // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.$serializer.descriptor|{}descriptor[0]
+                final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+            final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.$serializer.childSerializers|childSerializers(){}[0]
+            final fun deserialize(kotlinx.serialization.encoding/Decoder): org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+            final fun serialize(kotlinx.serialization.encoding/Encoder, org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created) // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;org.ensodai.avalonmediacard.contract.auth.InitialAdminSetupOutcome.Created){}[0]
+        }
+
+        final object Companion { // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.Companion|null[0]
+            final val $childSerializers // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.Companion.$childSerializers|{}$childSerializers[0]
+
+            final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created> // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Created.Companion.serializer|serializer(){}[0]
+        }
+    }
+
+    final class Rejected : org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome { // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected|null[0]
+        constructor <init>(org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason) // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected.<init>|<init>(org.ensodai.avalonmediacard.contract.auth.InitialAdminRejectionReason){}[0]
+
+        final val reason // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected.reason|{}reason[0]
+            final fun <get-reason>(): org.ensodai.avalonmediacard.contract.auth/InitialAdminRejectionReason // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected.reason.<get-reason>|<get-reason>(){}[0]
+
+        final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected.toString|toString(){}[0]
+
+        final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected> { // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected.$serializer|null[0]
+            final val descriptor // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected.$serializer.descriptor|{}descriptor[0]
+                final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+            final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected.$serializer.childSerializers|childSerializers(){}[0]
+            final fun deserialize(kotlinx.serialization.encoding/Decoder): org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+            final fun serialize(kotlinx.serialization.encoding/Encoder, org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected) // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;org.ensodai.avalonmediacard.contract.auth.InitialAdminSetupOutcome.Rejected){}[0]
+        }
+
+        final object Companion { // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected.Companion|null[0]
+            final val $childSerializers // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected.Companion.$childSerializers|{}$childSerializers[0]
+
+            final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected> // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Rejected.Companion.serializer|serializer(){}[0]
+        }
+    }
+
+    final object Companion : kotlinx.serialization.internal/SerializerFactory { // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome> // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Companion.serializer|serializer(){}[0]
+        final fun serializer(kotlin/Array<out kotlinx.serialization/KSerializer<*>>...): kotlinx.serialization/KSerializer<*> // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupOutcome.Companion.serializer|serializer(kotlin.Array<out|kotlinx.serialization.KSerializer<*>>...){}[0]
+    }
+}
+
+sealed interface org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus { // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus|null[0]
+    final class Ready : org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus { // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready|null[0]
+        constructor <init>(org.ensodai.avalonmediacard.contract.auth/CatalogSetupState) // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready.<init>|<init>(org.ensodai.avalonmediacard.contract.auth.CatalogSetupState){}[0]
+
+        final val catalogState // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready.catalogState|{}catalogState[0]
+            final fun <get-catalogState>(): org.ensodai.avalonmediacard.contract.auth/CatalogSetupState // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready.catalogState.<get-catalogState>|<get-catalogState>(){}[0]
+
+        final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready.hashCode|hashCode(){}[0]
+        final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready.toString|toString(){}[0]
+
+        final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready> { // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready.$serializer|null[0]
+            final val descriptor // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready.$serializer.descriptor|{}descriptor[0]
+                final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+            final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready.$serializer.childSerializers|childSerializers(){}[0]
+            final fun deserialize(kotlinx.serialization.encoding/Decoder): org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+            final fun serialize(kotlinx.serialization.encoding/Encoder, org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready) // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;org.ensodai.avalonmediacard.contract.auth.ServerSetupStatus.Ready){}[0]
+        }
+
+        final object Companion { // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready.Companion|null[0]
+            final val $childSerializers // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready.Companion.$childSerializers|{}$childSerializers[0]
+
+            final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready> // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Ready.Companion.serializer|serializer(){}[0]
+        }
+    }
+
+    final object Companion : kotlinx.serialization.internal/SerializerFactory { // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus> // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Companion.serializer|serializer(){}[0]
+        final fun serializer(kotlin/Array<out kotlinx.serialization/KSerializer<*>>...): kotlinx.serialization/KSerializer<*> // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.Companion.serializer|serializer(kotlin.Array<out|kotlinx.serialization.KSerializer<*>>...){}[0]
+    }
+
+    final object NeedsInitialAdmin : kotlinx.serialization.internal/SerializerFactory, org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus { // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.NeedsInitialAdmin|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.NeedsInitialAdmin.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.NeedsInitialAdmin.hashCode|hashCode(){}[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.NeedsInitialAdmin> // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.NeedsInitialAdmin.serializer|serializer(){}[0]
+        final fun serializer(kotlin/Array<out kotlinx.serialization/KSerializer<*>>...): kotlinx.serialization/KSerializer<*> // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.NeedsInitialAdmin.serializer|serializer(kotlin.Array<out|kotlinx.serialization.KSerializer<*>>...){}[0]
+        final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.auth/ServerSetupStatus.NeedsInitialAdmin.toString|toString(){}[0]
     }
 }
 
@@ -5587,6 +5793,32 @@ final class org.ensodai.avalonmediacard.contract.auth/AuthResponse { // org.enso
         final val $childSerializers // org.ensodai.avalonmediacard.contract.auth/AuthResponse.Companion.$childSerializers|{}$childSerializers[0]
 
         final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.auth/AuthResponse> // org.ensodai.avalonmediacard.contract.auth/AuthResponse.Companion.serializer|serializer(){}[0]
+    }
+}
+
+final class org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest { // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest|null[0]
+    constructor <init>(kotlin/String, kotlin/String) // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.<init>|<init>(kotlin.String;kotlin.String){}[0]
+
+    final val password // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.password|{}password[0]
+        final fun <get-password>(): kotlin/String // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.password.<get-password>|<get-password>(){}[0]
+    final val username // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.username|{}username[0]
+        final fun <get-username>(): kotlin/String // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.username.<get-username>|<get-username>(){}[0]
+
+    final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.toString|toString(){}[0]
+
+    final object $serializer : kotlinx.serialization.internal/GeneratedSerializer<org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest> { // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.$serializer|null[0]
+        final val descriptor // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.$serializer.descriptor|{}descriptor[0]
+            final fun <get-descriptor>(): kotlinx.serialization.descriptors/SerialDescriptor // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.$serializer.descriptor.<get-descriptor>|<get-descriptor>(){}[0]
+
+        final fun childSerializers(): kotlin/Array<kotlinx.serialization/KSerializer<*>> // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.$serializer.childSerializers|childSerializers(){}[0]
+        final fun deserialize(kotlinx.serialization.encoding/Decoder): org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.$serializer.deserialize|deserialize(kotlinx.serialization.encoding.Decoder){}[0]
+        final fun serialize(kotlinx.serialization.encoding/Encoder, org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest) // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.$serializer.serialize|serialize(kotlinx.serialization.encoding.Encoder;org.ensodai.avalonmediacard.contract.auth.InitialAdminSetupRequest){}[0]
+    }
+
+    final object Companion { // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.Companion|null[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest> // org.ensodai.avalonmediacard.contract.auth/InitialAdminSetupRequest.Companion.serializer|serializer(){}[0]
     }
 }
 
@@ -9865,15 +10097,19 @@ final class org.ensodai.avalonmediacard.contract.slot/GlobalManifest { // org.en
 
 final class org.ensodai.avalonmediacard.contract.slot/LayoutNode { // org.ensodai.avalonmediacard.contract.slot/LayoutNode|null[0]
     constructor <init>(kotlin/String, org.ensodai.avalonmediacard.contract.slot/SlotId) // org.ensodai.avalonmediacard.contract.slot/LayoutNode.<init>|<init>(kotlin.String;org.ensodai.avalonmediacard.contract.slot.SlotId){}[0]
+    constructor <init>(kotlin/String, org.ensodai.avalonmediacard.contract.slot/SlotId, kotlin/String? = ...) // org.ensodai.avalonmediacard.contract.slot/LayoutNode.<init>|<init>(kotlin.String;org.ensodai.avalonmediacard.contract.slot.SlotId;kotlin.String?){}[0]
 
     final val nodeId // org.ensodai.avalonmediacard.contract.slot/LayoutNode.nodeId|{}nodeId[0]
         final fun <get-nodeId>(): kotlin/String // org.ensodai.avalonmediacard.contract.slot/LayoutNode.nodeId.<get-nodeId>|<get-nodeId>(){}[0]
     final val slotId // org.ensodai.avalonmediacard.contract.slot/LayoutNode.slotId|{}slotId[0]
         final fun <get-slotId>(): org.ensodai.avalonmediacard.contract.slot/SlotId // org.ensodai.avalonmediacard.contract.slot/LayoutNode.slotId.<get-slotId>|<get-slotId>(){}[0]
+    final val title // org.ensodai.avalonmediacard.contract.slot/LayoutNode.title|{}title[0]
+        final fun <get-title>(): kotlin/String? // org.ensodai.avalonmediacard.contract.slot/LayoutNode.title.<get-title>|<get-title>(){}[0]
 
     final fun component1(): kotlin/String // org.ensodai.avalonmediacard.contract.slot/LayoutNode.component1|component1(){}[0]
     final fun component2(): org.ensodai.avalonmediacard.contract.slot/SlotId // org.ensodai.avalonmediacard.contract.slot/LayoutNode.component2|component2(){}[0]
-    final fun copy(kotlin/String = ..., org.ensodai.avalonmediacard.contract.slot/SlotId = ...): org.ensodai.avalonmediacard.contract.slot/LayoutNode // org.ensodai.avalonmediacard.contract.slot/LayoutNode.copy|copy(kotlin.String;org.ensodai.avalonmediacard.contract.slot.SlotId){}[0]
+    final fun component3(): kotlin/String? // org.ensodai.avalonmediacard.contract.slot/LayoutNode.component3|component3(){}[0]
+    final fun copy(kotlin/String = ..., org.ensodai.avalonmediacard.contract.slot/SlotId = ..., kotlin/String? = ...): org.ensodai.avalonmediacard.contract.slot/LayoutNode // org.ensodai.avalonmediacard.contract.slot/LayoutNode.copy|copy(kotlin.String;org.ensodai.avalonmediacard.contract.slot.SlotId;kotlin.String?){}[0]
     final fun equals(kotlin/Any?): kotlin/Boolean // org.ensodai.avalonmediacard.contract.slot/LayoutNode.equals|equals(kotlin.Any?){}[0]
     final fun hashCode(): kotlin/Int // org.ensodai.avalonmediacard.contract.slot/LayoutNode.hashCode|hashCode(){}[0]
     final fun toString(): kotlin/String // org.ensodai.avalonmediacard.contract.slot/LayoutNode.toString|toString(){}[0]

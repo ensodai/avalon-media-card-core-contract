@@ -298,6 +298,62 @@ public final class org/ensodai/avalonmediacard/contract/admin/TestTmdbProxyReque
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
+public final class org/ensodai/avalonmediacard/contract/admin/TmdbConnectionFailureReason : java/lang/Enum {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionFailureReason$Companion;
+	public static final field EMPTY_TOKEN Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionFailureReason;
+	public static final field LOOKS_LIKE_V3_API_KEY Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionFailureReason;
+	public static final field NETWORK_UNREACHABLE Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionFailureReason;
+	public static final field UNAUTHORIZED Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionFailureReason;
+	public static final field UNEXPECTED_ERROR Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionFailureReason;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionFailureReason;
+	public static fun values ()[Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionFailureReason;
+}
+
+public final class org/ensodai/avalonmediacard/contract/admin/TmdbConnectionFailureReason$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public abstract interface class org/ensodai/avalonmediacard/contract/admin/TmdbConnectionOutcome {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionOutcome$Companion;
+}
+
+public final class org/ensodai/avalonmediacard/contract/admin/TmdbConnectionOutcome$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/admin/TmdbConnectionOutcome$Connected : org/ensodai/avalonmediacard/contract/admin/TmdbConnectionOutcome {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionOutcome$Connected;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class org/ensodai/avalonmediacard/contract/admin/TmdbConnectionOutcome$Failed : org/ensodai/avalonmediacard/contract/admin/TmdbConnectionOutcome {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionOutcome$Failed$Companion;
+	public fun <init> (Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionFailureReason;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getReason ()Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionFailureReason;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/admin/TmdbConnectionOutcome$Failed$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionOutcome$Failed$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionOutcome$Failed;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/admin/TmdbConnectionOutcome$Failed;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/admin/TmdbConnectionOutcome$Failed$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class org/ensodai/avalonmediacard/contract/admin/TmdbProxySettingDto {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/admin/TmdbProxySettingDto$Companion;
 	public fun <init> ()V
@@ -725,6 +781,118 @@ public final class org/ensodai/avalonmediacard/contract/auth/AuthState$Guest : o
 	public fun toString ()Ljava/lang/String;
 }
 
+public final class org/ensodai/avalonmediacard/contract/auth/CatalogSetupState : java/lang/Enum {
+	public static final field CONFIGURED Lorg/ensodai/avalonmediacard/contract/auth/CatalogSetupState;
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/auth/CatalogSetupState$Companion;
+	public static final field MISSING_TMDB_TOKEN Lorg/ensodai/avalonmediacard/contract/auth/CatalogSetupState;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/auth/CatalogSetupState;
+	public static fun values ()[Lorg/ensodai/avalonmediacard/contract/auth/CatalogSetupState;
+}
+
+public final class org/ensodai/avalonmediacard/contract/auth/CatalogSetupState$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/auth/InitialAdminRejectionReason : java/lang/Enum {
+	public static final field ALREADY_INITIALIZED Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminRejectionReason;
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminRejectionReason$Companion;
+	public static final field PASSWORD_TOO_SHORT Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminRejectionReason;
+	public static final field USERNAME_TAKEN Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminRejectionReason;
+	public static final field USERNAME_TOO_SHORT Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminRejectionReason;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminRejectionReason;
+	public static fun values ()[Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminRejectionReason;
+}
+
+public final class org/ensodai/avalonmediacard/contract/auth/InitialAdminRejectionReason$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public abstract interface class org/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Companion;
+}
+
+public final class org/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Created : org/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Created$Companion;
+	public synthetic fun <init> (Ljava/lang/String;Lkotlin/uuid/Uuid;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/model/UserRole;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getRole ()Lorg/ensodai/avalonmediacard/contract/model/UserRole;
+	public final fun getToken ()Ljava/lang/String;
+	public final fun getUserId-RoLsysU ()Lkotlin/uuid/Uuid;
+	public final fun getUsername ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Created$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Created$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Created;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Created;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Created$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Rejected : org/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Rejected$Companion;
+	public fun <init> (Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminRejectionReason;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getReason ()Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminRejectionReason;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Rejected$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Rejected$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Rejected;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Rejected;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/auth/InitialAdminSetupOutcome$Rejected$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/auth/InitialAdminSetupRequest {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminSetupRequest$Companion;
+	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getPassword ()Ljava/lang/String;
+	public final fun getUsername ()Ljava/lang/String;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/auth/InitialAdminSetupRequest$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminSetupRequest$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminSetupRequest;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminSetupRequest;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/auth/InitialAdminSetupRequest$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
 public final class org/ensodai/avalonmediacard/contract/auth/LoginRequest {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/auth/LoginRequest$Companion;
 	public fun <init> (Ljava/lang/String;Ljava/lang/String;)V
@@ -780,6 +948,46 @@ public final synthetic class org/ensodai/avalonmediacard/contract/auth/RegisterR
 }
 
 public final class org/ensodai/avalonmediacard/contract/auth/RegisterRequest$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public abstract interface class org/ensodai/avalonmediacard/contract/auth/ServerSetupStatus {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/auth/ServerSetupStatus$Companion;
+}
+
+public final class org/ensodai/avalonmediacard/contract/auth/ServerSetupStatus$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/auth/ServerSetupStatus$NeedsInitialAdmin : org/ensodai/avalonmediacard/contract/auth/ServerSetupStatus {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/auth/ServerSetupStatus$NeedsInitialAdmin;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class org/ensodai/avalonmediacard/contract/auth/ServerSetupStatus$Ready : org/ensodai/avalonmediacard/contract/auth/ServerSetupStatus {
+	public static final field Companion Lorg/ensodai/avalonmediacard/contract/auth/ServerSetupStatus$Ready$Companion;
+	public fun <init> (Lorg/ensodai/avalonmediacard/contract/auth/CatalogSetupState;)V
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getCatalogState ()Lorg/ensodai/avalonmediacard/contract/auth/CatalogSetupState;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final synthetic class org/ensodai/avalonmediacard/contract/auth/ServerSetupStatus$Ready$$serializer : kotlinx/serialization/internal/GeneratedSerializer {
+	public static final field INSTANCE Lorg/ensodai/avalonmediacard/contract/auth/ServerSetupStatus$Ready$$serializer;
+	public final fun childSerializers ()[Lkotlinx/serialization/KSerializer;
+	public synthetic fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Ljava/lang/Object;
+	public final fun deserialize (Lkotlinx/serialization/encoding/Decoder;)Lorg/ensodai/avalonmediacard/contract/auth/ServerSetupStatus$Ready;
+	public final fun getDescriptor ()Lkotlinx/serialization/descriptors/SerialDescriptor;
+	public synthetic fun serialize (Lkotlinx/serialization/encoding/Encoder;Ljava/lang/Object;)V
+	public final fun serialize (Lkotlinx/serialization/encoding/Encoder;Lorg/ensodai/avalonmediacard/contract/auth/ServerSetupStatus$Ready;)V
+	public fun typeParametersSerializers ()[Lkotlinx/serialization/KSerializer;
+}
+
+public final class org/ensodai/avalonmediacard/contract/auth/ServerSetupStatus$Ready$Companion {
 	public final fun serializer ()Lkotlinx/serialization/KSerializer;
 }
 
@@ -7065,6 +7273,7 @@ public abstract interface class org/ensodai/avalonmediacard/contract/rpc/AdminRp
 	public abstract fun clearMediaCache (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun createUser (Lorg/ensodai/avalonmediacard/contract/admin/CreateUserRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun deleteUser-D6UUmsg (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun diagnoseTmdbConnection (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun getGlobalIntegrationSettings (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun getPluginProxySettings (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun getSystemInfo (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
@@ -7098,6 +7307,7 @@ public final class org/ensodai/avalonmediacard/contract/rpc/AdminRpcService$$rpc
 	public fun clearMediaCache (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun createUser (Lorg/ensodai/avalonmediacard/contract/admin/CreateUserRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun deleteUser-D6UUmsg (Lkotlin/uuid/Uuid;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun diagnoseTmdbConnection (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun getGlobalIntegrationSettings (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun getPluginProxySettings (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun getSystemInfo (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
@@ -7173,9 +7383,11 @@ public final class org/ensodai/avalonmediacard/contract/rpc/AiRecommendationsRpc
 
 public abstract interface class org/ensodai/avalonmediacard/contract/rpc/AuthRpcService {
 	public abstract fun authenticate (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun createInitialAdmin (Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminSetupRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun exchangeOAuthCode (Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun getIntegrationsStatus (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun getOAuthUrl (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public abstract fun getSetupStatus (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun login (Lorg/ensodai/avalonmediacard/contract/auth/LoginRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun register (Lorg/ensodai/avalonmediacard/contract/auth/RegisterRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public abstract fun updateLocale (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
@@ -7185,9 +7397,11 @@ public final class org/ensodai/avalonmediacard/contract/rpc/AuthRpcService$$rpcS
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/rpc/AuthRpcService$$rpcServiceStub$Companion;
 	public fun <init> (JLkotlinx/rpc/RpcClient;)V
 	public fun authenticate (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun createInitialAdmin (Lorg/ensodai/avalonmediacard/contract/auth/InitialAdminSetupRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun exchangeOAuthCode (Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun getIntegrationsStatus (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun getOAuthUrl (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+	public fun getSetupStatus (Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun login (Lorg/ensodai/avalonmediacard/contract/auth/LoginRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun register (Lorg/ensodai/avalonmediacard/contract/auth/RegisterRequest;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
 	public fun updateLocale (Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
@@ -8337,13 +8551,17 @@ public final class org/ensodai/avalonmediacard/contract/slot/IconType$Companion 
 public final class org/ensodai/avalonmediacard/contract/slot/LayoutNode {
 	public static final field Companion Lorg/ensodai/avalonmediacard/contract/slot/LayoutNode$Companion;
 	public fun <init> (Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/slot/SlotId;)V
+	public fun <init> (Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/slot/SlotId;Ljava/lang/String;)V
+	public synthetic fun <init> (Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/slot/SlotId;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 	public final fun component1 ()Ljava/lang/String;
 	public final fun component2 ()Lorg/ensodai/avalonmediacard/contract/slot/SlotId;
-	public final fun copy (Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/slot/SlotId;)Lorg/ensodai/avalonmediacard/contract/slot/LayoutNode;
-	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/slot/LayoutNode;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/slot/SlotId;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/slot/LayoutNode;
+	public final fun component3 ()Ljava/lang/String;
+	public final fun copy (Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/slot/SlotId;Ljava/lang/String;)Lorg/ensodai/avalonmediacard/contract/slot/LayoutNode;
+	public static synthetic fun copy$default (Lorg/ensodai/avalonmediacard/contract/slot/LayoutNode;Ljava/lang/String;Lorg/ensodai/avalonmediacard/contract/slot/SlotId;Ljava/lang/String;ILjava/lang/Object;)Lorg/ensodai/avalonmediacard/contract/slot/LayoutNode;
 	public fun equals (Ljava/lang/Object;)Z
 	public final fun getNodeId ()Ljava/lang/String;
 	public final fun getSlotId ()Lorg/ensodai/avalonmediacard/contract/slot/SlotId;
+	public final fun getTitle ()Ljava/lang/String;
 	public fun hashCode ()I
 	public fun toString ()Ljava/lang/String;
 }

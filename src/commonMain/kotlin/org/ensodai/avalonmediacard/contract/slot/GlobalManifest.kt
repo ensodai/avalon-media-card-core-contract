@@ -6,8 +6,11 @@ import kotlinx.serialization.Serializable
 @Serializable
 data class LayoutNode(
     val nodeId: String,
-    val slotId: SlotId
-)
+    val slotId: SlotId,
+    val title: String? = null
+) {
+    constructor(nodeId: String, slotId: SlotId) : this(nodeId, slotId, null)
+}
 
 @Serializable
 data class ScreenManifest(
